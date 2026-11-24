@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "src/data.ts": {
-    "mtime": 1795494408.3804574,
-    "seen": 1795494492.9719398,
-    "ast_hash": "6f301ce7442ca8494974b14bb45ed069",
+    "mtime": 1795495371.5543618,
+    "seen": 1795495503.674045,
+    "ast_hash": "98d1fe76a3169285642e5cbac73ee6d5",
     "semantic_hash": ""
   },
   "src/hooks.ts": {
@@ -96,9 +96,9 @@
     "semantic_hash": ""
   },
   "src/pet/ClaudePet.tsx": {
-    "mtime": 1795494408.3824563,
-    "seen": 1795494492.9720564,
-    "ast_hash": "166e368491772d335039c9dc8ce7d8b7",
+    "mtime": 1795495371.5663474,
+    "seen": 1795495503.6740534,
+    "ast_hash": "0a4c989f57b0d3cc1036c294a6ce1a29",
     "semantic_hash": ""
   },
   "src/sections/About.tsx": {
@@ -108,9 +108,9 @@
     "semantic_hash": ""
   },
   "src/sections/Experience.tsx": {
-    "mtime": 1795494449.4621327,
-    "seen": 1795494492.9720733,
-    "ast_hash": "97fc1db23c7fd7b366fae5141a2786cd",
+    "mtime": 1795495371.555357,
+    "seen": 1795495503.6740563,
+    "ast_hash": "0ee968be1fbaab0394e8368d61af63dd",
     "semantic_hash": ""
   },
   "src/sections/Footer.tsx": {
@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "src/sections/Work.tsx": {
-    "mtime": 1795494449.4156077,
-    "seen": 1795494492.9721005,
-    "ast_hash": "8aea38db9fd280adeb6d22a9dd1f6461",
+    "mtime": 1795495432.8699155,
+    "seen": 1795495503.6740644,
+    "ast_hash": "18fc75a939c55e3db30e53d3b8769367",
     "semantic_hash": ""
   },
   "tsconfig.json": {
@@ -168,15 +168,27 @@
     "semantic_hash": ""
   },
   "src/components/ProjectCarousel.tsx": {
-    "mtime": 1795210969.338223,
-    "seen": 1795211013.0858757,
-    "ast_hash": "472f9c9cc5b57fc9a1e3eee941f65662",
+    "mtime": 1795495371.559362,
+    "seen": 1795495503.6740313,
+    "ast_hash": "1436de22f4fe8f203db8a0a1eb2ea256",
     "semantic_hash": ""
   },
   "src/components/SectionTitle.tsx": {
     "mtime": 1795211777.28728,
     "seen": 1795211819.5036626,
     "ast_hash": "bcc83a0479fb4d820866b0bbf4dab494",
+    "semantic_hash": ""
+  },
+  "src/components/McpScene.tsx": {
+    "mtime": 1795495432.7848303,
+    "seen": 1795495503.6740253,
+    "ast_hash": "d13b8714350f51e1cf874981e475be83",
+    "semantic_hash": ""
+  },
+  "src/pet/BlackHole.tsx": {
+    "mtime": 1795495370.1065743,
+    "seen": 1795495503.674051,
+    "ast_hash": "b4620ff4bf46025fd9430c6f10414778",
     "semantic_hash": ""
   },
   "package-lock.json": {

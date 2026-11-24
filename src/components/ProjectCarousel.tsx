@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import McpScene from '@/components/McpScene';
 import type { Project } from '@/data';
 import { asset } from '@/hooks';
 
@@ -95,6 +96,7 @@ export default function ProjectCarousel({ projects, onOpen }: Props) {
   return (
     <div className="relative">
       <div
+        data-clawd-stage
         role="region"
         aria-roledescription="carousel"
         aria-label="Proyectos"
@@ -124,6 +126,7 @@ export default function ProjectCarousel({ projects, onOpen }: Props) {
           return (
             <div
               key={i}
+              data-center={isCenter}
               aria-hidden={!isCenter}
               onClick={() => {
                 if (justDragged.current) return;
@@ -144,7 +147,11 @@ export default function ProjectCarousel({ projects, onOpen }: Props) {
                 pointerEvents: shown ? 'auto' : 'none',
               }}
             >
-              <img src={asset(p.images[0])} alt={p.title} draggable={false} className="absolute inset-0 h-full w-full object-cover" />
+              {p.scene === 'mcp' ? (
+                <McpScene className="absolute inset-0 h-full w-full" />
+              ) : (
+                <img src={asset(p.images[0])} alt={p.title} draggable={false} className="absolute inset-0 h-full w-full object-cover" />
+              )}
               {/* legibility scrims — only top and bottom, so the screenshot keeps its colour */}
               <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/55 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 h-[48%] bg-gradient-to-t from-black/85 via-black/45 to-transparent" />

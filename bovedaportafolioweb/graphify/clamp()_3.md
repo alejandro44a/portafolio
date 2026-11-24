@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/ClickSpark.tsx"
+source_file: "src/pet/ClaudePet.tsx"
 type: "code"
-community: "ClickSpark Effects"
-location: "L91"
+community: "Community 2"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ClickSpark_Effects
+  - community/Community_2
 ---
 
 # clamp()
 
 ## Connections
-- [[ClickSpark]] - `calls` [EXTRACTED]
-- [[ClickSpark.tsx]] - `contains` [EXTRACTED]
-- [[smoothstep()_1]] - `calls` [EXTRACTED]
+- [[ClaudePet()]] - `calls` [EXTRACTED]
+- [[ClaudePet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ClickSpark_Effects
+#graphify/code #graphify/EXTRACTED #community/Community_2

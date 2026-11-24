@@ -34,8 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_App Shell & Sections]]
+- 2 edges to [[_COMMUNITY_App Shell & Sections]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[Magnet.tsx]] - degree 17, connects to 1 community
+- [[Magnet.tsx]] - degree 17, connects to 2 communities
 - [[Magnet()]] - degree 7, connects to 1 community

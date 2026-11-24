@@ -30,13 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_App Shell & Sections]]
+- 2 edges to [[_COMMUNITY_App Shell & Sections]]
 - 1 edge to [[_COMMUNITY_Dev Toolchain]]
 - 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_DecryptedText Scramble]]
 
 ## Top bridge nodes
+- [[ScrollVelocity.tsx]] - degree 13, connects to 2 communities
 - [[motion_1]] - degree 4, connects to 2 communities
-- [[ScrollVelocity.tsx]] - degree 13, connects to 1 community
 - [[ScrollVelocity()]] - degree 3, connects to 1 community
 - [[motion@12.43.0]] - degree 2, connects to 1 community

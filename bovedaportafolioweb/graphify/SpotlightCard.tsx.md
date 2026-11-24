@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Palette]] - `contains` [EXTRACTED]
-- [[SHAPES]] - `contains` [EXTRACTED]
+- [[SHAPES_1]] - `contains` [EXTRACTED]
 - [[Settings_1]] - `contains` [EXTRACTED]
 - [[Skills.tsx]] - `imports_from` [EXTRACTED]
 - [[SpotlightCard()]] - `contains` [EXTRACTED]

@@ -33,8 +33,10 @@ export default function Experience() {
         ))}
       </ul>
 
-      <p className="mt-24 border-b border-line pb-3 text-bone/60">Formación</p>
-      <ul>
+      <div className="mt-28">
+        <SectionTitle text="Formación" italic={4} count={education.length} note="Formación académica — ingeniería y sistemas." />
+      </div>
+      <ul className="mt-10 border-t border-line">
         {education.map((e) => (
           <Row key={e.school} left={e.status} title={e.degree} sub={e.school} right={e.period} />
         ))}

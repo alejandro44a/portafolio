@@ -52,8 +52,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_App Shell & Sections]]
 - 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
 - [[package.json]] - degree 27, connects to 4 communities

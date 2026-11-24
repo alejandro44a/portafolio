@@ -68,7 +68,32 @@ body {
 
 dialog::backdrop { background: rgb(0 0 0 / .7); backdrop-filter: blur(6px); }
 
+/* MCP scene. html[data-clawd]: free | docked | hidden, set by ClaudePet (absent until it loads) */
+.mcp-static { opacity: 0; transition: opacity .25s; }
+html:not([data-clawd]) .mcp-static,
+html[data-clawd="hidden"] .mcp-static,
+html[data-clawd="docked"] [data-center="false"] .mcp-static,
+.mcp-always .mcp-static { opacity: 1; }
+
+.mcp-aura, .mcp-beams { opacity: .25; transition: opacity .8s; }
+html:not([data-clawd="free"]) .mcp-aura, html:not([data-clawd="free"]) .mcp-beams,
+.mcp-always .mcp-aura, .mcp-always .mcp-beams { opacity: 1; }
+
+.mcp-beams path { stroke: #ffc3a3; stroke-width: 2; stroke-dasharray: 3 7; animation: mcp-flow .9s linear infinite; filter: drop-shadow(0 0 4px #d97757); }
+.mcp-orbit, .mcp-pulse { transform-box: fill-box; transform-origin: center; }
+.mcp-orbit { animation: mcp-spin 14s linear infinite; }
+.mcp-orbit-rev { animation-duration: 9s; animation-direction: reverse; }
+.mcp-pulse { animation: mcp-pulse 2.6s ease-in-out infinite; }
+.mcp-seg { animation: mcp-seg 2.1s ease-in-out infinite; }
+@keyframes mcp-spin { to { transform: rotate(360deg); } }
+@keyframes mcp-flow { to { stroke-dashoffset: -20; } }
+@keyframes mcp-pulse { 50% { transform: scale(1.12); opacity: .75; } }
+@keyframes mcp-seg { 25% { filter: brightness(1.28); transform: translateY(-2px); } 60% { filter: none; transform: none; } }
+
+/* while Clawd is travelling or docked, clicks belong to the card underneath */
+[data-story]:not([data-story="free"]) button { pointer-events: none !important; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .holo, .caret::after { animation: none; }
+  .holo, .caret::after, .mcp-scene * { animation: none !important; }
 }

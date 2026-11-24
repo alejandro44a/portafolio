@@ -12,6 +12,7 @@ tags:
 # three
 
 ## Connections
+- [[BlackHole.tsx]] - `imports_from` [EXTRACTED]
 - [[ClaudePet.tsx]] - `imports_from` [EXTRACTED]
 - [[package.json]] - `imports` [EXTRACTED]
 - [[three@0.187.0]] - `declares` [EXTRACTED]

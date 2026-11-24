@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[@react-threefiber@9.8.2]] - `declares` [EXTRACTED]
+- [[BlackHole.tsx]] - `imports_from` [EXTRACTED]
 - [[ClaudePet.tsx]] - `imports_from` [EXTRACTED]
 - [[package.json]] - `imports` [EXTRACTED]
 

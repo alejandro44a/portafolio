@@ -1,17 +1,17 @@
 # Graph Report - portafoliowebalejandroabrego  (2026-11-23)
 
 ## Corpus Check
-- 29 files · ~22,497 words
+- 31 files · ~25,231 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .css 1)
 
 ## Summary
-- 269 nodes · 440 edges · 16 communities
+- 282 nodes · 469 edges · 16 communities
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.83)
 - Token cost: 68,091 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c2d10388`
+- Built from commit: `c144de60`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -28,34 +28,34 @@
 - TypeScript Config
 - ScrollVelocity.tsx
 - LiquidChrome WebGL Shader
-- Noise Grain Overlay
+- react
 - SpotlightCard Glow
 - Brand Identity & Fonts
 - Portafolio web — Alejandro Abrego
 
 ## God Nodes (most connected - your core abstractions)
-1. `react` - 18 edges
+1. `react` - 20 edges
 2. `compilerOptions` - 13 edges
 3. `App()` - 12 edges
-4. `DecryptedText()` - 9 edges
-5. `ClickSpark` - 8 edges
-6. `Work()` - 7 edges
-7. `asset()` - 7 edges
-8. `useClock()` - 7 edges
-9. `Hero()` - 7 edges
-10. `Noise()` - 7 edges
+4. `ClaudePet()` - 9 edges
+5. `DecryptedText()` - 9 edges
+6. `Work()` - 8 edges
+7. `ClickSpark` - 8 edges
+8. `asset()` - 7 edges
+9. `useClock()` - 7 edges
+10. `Hero()` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `About()` --calls--> `ScrollVelocity()`  [EXTRACTED]
-  src/sections/About.tsx → src/components/ScrollVelocity.tsx
-- `About()` --calls--> `SplitText()`  [EXTRACTED]
-  src/sections/About.tsx → src/components/SplitText.tsx
-- `Footer()` --calls--> `Magnet()`  [EXTRACTED]
-  src/sections/Footer.tsx → src/components/Magnet.tsx
-- `Skills()` --calls--> `SpotlightCard()`  [EXTRACTED]
-  src/sections/Skills.tsx → src/components/SpotlightCard.tsx
-- `TopBar()` --calls--> `DecryptedText()`  [EXTRACTED]
-  src/sections/TopBar.tsx → src/components/DecryptedText.tsx
+- `App()` --calls--> `Work()`  [EXTRACTED]
+  src/App.tsx → src/sections/Work.tsx
+- `Work()` --calls--> `SectionTitle()`  [EXTRACTED]
+  src/sections/Work.tsx → src/components/SectionTitle.tsx
+- `Work()` --calls--> `TiltedCard()`  [EXTRACTED]
+  src/sections/Work.tsx → src/components/TiltedCard.tsx
+- `App()` --calls--> `ClickSpark`  [EXTRACTED]
+  src/App.tsx → src/components/ClickSpark.tsx
+- `About()` --calls--> `asset()`  [EXTRACTED]
+  src/sections/About.tsx → src/hooks.ts
 
 ## Import Cycles
 - None detected.
@@ -66,16 +66,16 @@
 ## Communities (16 total, 0 thin omitted)
 
 ### Community 0 - "App Shell & Sections"
-Cohesion: 0.13
-Nodes (26): react, App(), ClaudePet, ProjectCarousel(), Props, useCardSize(), SectionTitle(), education (+18 more)
+Cohesion: 0.11
+Nodes (27): App(), ClaudePet, BLENDS, clamp(), drawHair(), drawSpeck(), generator(), Noise() (+19 more)
 
 ### Community 1 - "Dev Toolchain"
 Cohesion: 0.08
 Nodes (30): devDependencies, gh-pages@^6.3.0, tailwindcss@^4.3.5, @tailwindcss/vite@^4.3.5, @types/node@^26.6.6, @types/react@^19.3.0, @types/react-dom@^19.3.0, @types/three@^0.187.0 (+22 more)
 
 ### Community 2 - "ClaudePet.tsx"
-Cohesion: 0.17
-Nodes (15): @react-three/fiber@^9.8.2, three@^0.187.0, @react-three/fiber, three, bodyGeometry, ClaudePet(), Clawd(), CLICK_LINES (+7 more)
+Cohesion: 0.13
+Nodes (22): @react-three/fiber@^9.8.2, three@^0.187.0, @react-three/fiber, three, BlackHole(), Quad(), bodyGeometry, clamp() (+14 more)
 
 ### Community 3 - "shadcn & React Bits Config"
 Cohesion: 0.11
@@ -113,9 +113,9 @@ Nodes (11): motion@^12.43.0, motion, FADE_STEPS, OUTLINE_STYLE, ScrollVelocity()
 Cohesion: 0.27
 Nodes (10): clamp(), compile(), link(), LiquidChrome(), LiquidChromeProps, parseColor(), Program, Settings (+2 more)
 
-### Community 12 - "Noise Grain Overlay"
-Cohesion: 0.33
-Nodes (9): BLENDS, clamp(), drawHair(), drawSpeck(), generator(), Noise(), NoiseBlendMode, NoiseProps (+1 more)
+### Community 12 - "react"
+Cohesion: 0.28
+Nodes (12): react, McpScene(), pt(), SEGMENTS, shapes, ProjectCarousel(), Props, useCardSize() (+4 more)
 
 ### Community 13 - "SpotlightCard Glow"
 Cohesion: 0.27
@@ -131,22 +131,22 @@ Nodes (3): Bóveda de Obsidian (`bovedaportafolioweb/`), Memoria en grafos (grap
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `UANL (Universidad Autonoma de Nuevo Leon)`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 114 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 118 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `App Shell & Sections` to `Dev Toolchain`, `ClaudePet.tsx`, `Magnet Hover Physics`, `ClickSpark Effects`, `DecryptedText Scramble`, `SplitText.tsx`, `TiltedCard 3D Tilt`, `ScrollVelocity.tsx`, `LiquidChrome WebGL Shader`, `Noise Grain Overlay`, `SpotlightCard Glow`?**
-  _High betweenness centrality (0.433) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `App Shell & Sections`, `Dev Toolchain`, `ClaudePet.tsx`, `Magnet Hover Physics`, `ClickSpark Effects`, `DecryptedText Scramble`, `SplitText.tsx`, `TiltedCard 3D Tilt`, `ScrollVelocity.tsx`, `LiquidChrome WebGL Shader`, `SpotlightCard Glow`?**
+  _High betweenness centrality (0.447) - this node is a cross-community bridge._
 - **What connects `UANL (Universidad Autonoma de Nuevo Leon)` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `App Shell & Sections` be split into smaller, more focused modules?**
-  _Cohesion score 0.1346153846153846 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.1141025641025641 - nodes in this community are weakly interconnected._
 - **Why does `dependencies` connect `SplitText.tsx` to `Dev Toolchain`, `ScrollVelocity.tsx`, `ClaudePet.tsx`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+  _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **Should `Dev Toolchain` be split into smaller, more focused modules?**
   _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
+- **Should `ClaudePet.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.12681159420289856 - nodes in this community are weakly interconnected._
 - **Should `shadcn & React Bits Config` be split into smaller, more focused modules?**
   _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
-- **Should `SplitText.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.08465608465608465 - nodes in this community are weakly interconnected._

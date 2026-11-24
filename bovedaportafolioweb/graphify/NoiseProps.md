@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Noise.tsx"
 type: "code"
-community: "Noise Grain Overlay"
+community: "App Shell & Sections"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Noise_Grain_Overlay
+  - community/App_Shell__Sections
 ---
 
 # NoiseProps
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Noise.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Noise_Grain_Overlay
+#graphify/code #graphify/EXTRACTED #community/App_Shell__Sections

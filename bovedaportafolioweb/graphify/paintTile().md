@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Noise.tsx"
 type: "code"
-community: "Noise Grain Overlay"
+community: "App Shell & Sections"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Noise_Grain_Overlay
+  - community/App_Shell__Sections
 ---
 
 # paintTile()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Noise()]] - `calls` [EXTRACTED]
 - [[Noise.tsx]] - `contains` [EXTRACTED]
-- [[clamp()_1]] - `calls` [EXTRACTED]
+- [[clamp()]] - `calls` [EXTRACTED]
 - [[generator()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Noise_Grain_Overlay
+#graphify/code #graphify/EXTRACTED #community/App_Shell__Sections

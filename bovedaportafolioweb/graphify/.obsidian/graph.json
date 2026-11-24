@@ -64,13 +64,6 @@
       }
     },
     {
-      "query": "tag:#community/Noise_Grain_Overlay",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
-      }
-    },
-    {
       "query": "tag:#community/SpotlightCard_Glow",
       "color": {
         "a": 1,

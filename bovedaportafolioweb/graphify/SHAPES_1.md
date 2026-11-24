@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ClickSpark.tsx"
+source_file: "src/components/SpotlightCard.tsx"
 type: "code"
-community: "ClickSpark Effects"
-location: "L86"
+community: "SpotlightCard Glow"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ClickSpark_Effects
+  - community/SpotlightCard_Glow
 ---
 
 # SHAPES
 
 ## Connections
-- [[ClickSpark.tsx]] - `contains` [EXTRACTED]
+- [[SpotlightCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ClickSpark_Effects
+#graphify/code #graphify/EXTRACTED #community/SpotlightCard_Glow

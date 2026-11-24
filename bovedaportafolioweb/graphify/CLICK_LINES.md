@@ -2,7 +2,7 @@
 source_file: "src/pet/ClaudePet.tsx"
 type: "code"
 community: "Community 2"
-location: "L31"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED

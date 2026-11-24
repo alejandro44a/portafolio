@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/Noise.tsx"
+source_file: "src/components/LiquidChrome.tsx"
 type: "code"
-community: "Noise Grain Overlay"
-location: "L35"
+community: "LiquidChrome WebGL Shader"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Noise_Grain_Overlay
+  - community/LiquidChrome_WebGL_Shader
 ---
 
 # clamp()
 
 ## Connections
-- [[Noise()]] - `calls` [EXTRACTED]
-- [[Noise.tsx]] - `contains` [EXTRACTED]
-- [[paintTile()]] - `calls` [EXTRACTED]
+- [[LiquidChrome()]] - `calls` [EXTRACTED]
+- [[LiquidChrome.tsx]] - `contains` [EXTRACTED]
+- [[parseColor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Noise_Grain_Overlay
+#graphify/code #graphify/EXTRACTED #community/LiquidChrome_WebGL_Shader

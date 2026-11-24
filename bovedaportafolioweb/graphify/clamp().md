@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/LiquidChrome.tsx"
+source_file: "src/components/Noise.tsx"
 type: "code"
-community: "LiquidChrome WebGL Shader"
-location: "L277"
+community: "App Shell & Sections"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LiquidChrome_WebGL_Shader
+  - community/App_Shell__Sections
 ---
 
 # clamp()
 
 ## Connections
-- [[LiquidChrome()]] - `calls` [EXTRACTED]
-- [[LiquidChrome.tsx]] - `contains` [EXTRACTED]
-- [[parseColor()]] - `calls` [EXTRACTED]
+- [[Noise()]] - `calls` [EXTRACTED]
+- [[Noise.tsx]] - `contains` [EXTRACTED]
+- [[paintTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LiquidChrome_WebGL_Shader
+#graphify/code #graphify/EXTRACTED #community/App_Shell__Sections

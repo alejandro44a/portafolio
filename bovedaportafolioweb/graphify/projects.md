@@ -1,12 +1,12 @@
 ---
 source_file: "src/data.ts"
 type: "code"
-community: "App Shell & Sections"
-location: "L33"
+community: "Community 12"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/App_Shell__Sections
+  - community/Community_12
 ---
 
 # projects
@@ -15,4 +15,4 @@ tags:
 - [[Work.tsx]] - `imports` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/App_Shell__Sections
+#graphify/code #graphify/EXTRACTED #community/Community_12

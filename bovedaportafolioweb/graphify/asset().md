@@ -1,12 +1,12 @@
 ---
 source_file: "src/hooks.ts"
 type: "code"
-community: "App Shell & Sections"
+community: "Community 12"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/App_Shell__Sections
+  - community/Community_12
 ---
 
 # asset()
@@ -20,4 +20,4 @@ tags:
 - [[Work.tsx]] - `imports` [EXTRACTED]
 - [[hooks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/App_Shell__Sections
+#graphify/code #graphify/EXTRACTED #community/Community_12

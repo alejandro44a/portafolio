@@ -27,10 +27,22 @@ export type Project = {
   description: string;
   tech: string[];
   images: string[];
+  scene?: 'mcp'; // illustrated cover instead of screenshots
   features: string[];
 };
 
 export const projects: Project[] = [
+  {
+    title: 'MCP para CRM',
+    kind: 'IA · Integración',
+    summary: 'Servidor MCP que conecta a Claude con un CRM corporativo.',
+    description:
+      'Servidor MCP (Model Context Protocol) en Python que permite a Claude consultar y operar un CRM corporativo en lenguaje natural: clientes, oportunidades, cotizaciones, actividades y reportes. Las escrituras muestran primero una vista previa, piden confirmación y después verifican que el cambio se guardó. Desarrollado con apoyo de IA (Claude Code): diseño, reglas de datos, pruebas y operación a mi cargo. La ilustración no muestra datos reales.',
+    tech: ['Python', 'MCP', 'FastMCP', 'API REST', 'OAuth2', 'Claude Code'],
+    images: [],
+    scene: 'mcp',
+    features: ['Consultas al CRM en lenguaje natural', 'Reportes con filtros y exportación', 'Escritura con vista previa, confirmación y verificación', 'Bloqueo de campos sensibles por listas blancas', 'Pruebas de regresión por cada falla encontrada'],
+  },
   {
     title: 'Traductor LSM',
     kind: 'IA · Visión',
@@ -73,7 +85,7 @@ export const experience = [
 export const skills = [
   { title: 'Lenguajes', items: ['Java', 'Kotlin', 'Dart', 'TypeScript', 'JavaScript', 'Python', 'C', 'C++', 'C#'] },
   { title: 'Frameworks & Tools', items: ['React', 'Flutter', 'Firebase', 'KorGE', 'Git', 'OpenCV'] },
-  { title: 'IA & Automatización', items: ['Claude Code', 'Codex', 'Servidores MCP', 'Automatización con IA', 'Diseño de prompts', 'Skills y agentes'] },
+  { title: 'IA & Automatización', items: ['Claude Code', 'Codex', 'Antigravity', 'n8n', 'Servidores MCP', 'Automatización con IA', 'Diseño de prompts', 'Skills y agentes'] },
   { title: 'CRM & Soporte', items: ['SugarCRM', 'Gestión de usuarios', 'Tickets y soporte', 'Reportes', 'Capacitación'] },
   { title: 'Datos', items: ['SQL', 'Modelado de tablas', 'Power BI', 'Excel'] },
   { title: 'Humanas', items: ['Trabajo en equipo', 'Comunicación', 'Adaptabilidad', 'Resolución de problemas'] },

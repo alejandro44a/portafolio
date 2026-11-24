@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ProjectCarousel.tsx"
 type: "code"
-community: "App Shell & Sections"
-location: "L20"
+community: "Community 12"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/App_Shell__Sections
+  - community/Community_12
 ---
 
 # useCardSize()
@@ -15,4 +15,4 @@ tags:
 - [[ProjectCarousel()]] - `calls` [EXTRACTED]
 - [[ProjectCarousel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/App_Shell__Sections
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -15,7 +15,7 @@ members: 11
 - [[Settings]] - code - src/components/LiquidChrome.tsx
 - [[Stroke]] - code - src/components/LiquidChrome.tsx
 - [[Target]] - code - src/components/LiquidChrome.tsx
-- [[clamp()]] - code - src/components/LiquidChrome.tsx
+- [[clamp()_1]] - code - src/components/LiquidChrome.tsx
 - [[compile()]] - code - src/components/LiquidChrome.tsx
 - [[link()]] - code - src/components/LiquidChrome.tsx
 - [[parseColor()]] - code - src/components/LiquidChrome.tsx
@@ -28,8 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_App Shell & Sections]]
+- 3 edges to [[_COMMUNITY_App Shell & Sections]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[LiquidChrome.tsx]] - degree 12, connects to 1 community
+- [[LiquidChrome.tsx]] - degree 12, connects to 2 communities
 - [[LiquidChrome()]] - degree 6, connects to 1 community

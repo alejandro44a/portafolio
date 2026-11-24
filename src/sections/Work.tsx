@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import McpScene from '@/components/McpScene';
 import ProjectCarousel from '@/components/ProjectCarousel';
 import SectionTitle from '@/components/SectionTitle';
 import TiltedCard from '@/components/TiltedCard';
@@ -41,18 +42,22 @@ export default function Work() {
         {open && (
           <div className="grid gap-8 p-5 sm:p-8 md:grid-cols-2">
             <div>
-              <TiltedCard
-                imageSrc={asset(open.images[shot])}
-                altText={open.title}
-                containerHeight="360px"
-                imageHeight="360px"
-                imageWidth="100%"
-                containerWidth="100%"
-                rotateAmplitude={8}
-                scaleOnHover={1.03}
-                glare={0.25}
-                radius={0}
-              />
+              {open.scene === 'mcp' ? (
+                <McpScene always className="block aspect-[300/330] w-full" />
+              ) : (
+                <TiltedCard
+                  imageSrc={asset(open.images[shot])}
+                  altText={open.title}
+                  containerHeight="360px"
+                  imageHeight="360px"
+                  imageWidth="100%"
+                  containerWidth="100%"
+                  rotateAmplitude={8}
+                  scaleOnHover={1.03}
+                  glare={0.25}
+                  radius={0}
+                />
+              )}
               <div className="mt-3 flex flex-wrap gap-2">
                 {open.images.map((img, i) => (
                   <button key={img} onClick={() => setShot(i)} aria-label={`Imagen ${i + 1}`} className={`h-12 w-16 overflow-hidden border ${i === shot ? 'border-clay' : 'border-line opacity-60'}`}>

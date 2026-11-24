@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[LiquidChrome()]] - `calls` [EXTRACTED]
 - [[LiquidChrome.tsx]] - `contains` [EXTRACTED]
-- [[clamp()]] - `calls` [EXTRACTED]
+- [[clamp()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LiquidChrome_WebGL_Shader

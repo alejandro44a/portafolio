@@ -20,3 +20,15 @@ Archivos: `src/data.ts`, `src/sections/` (About, Experience, Footer, Skills, Top
 
 > [!warning] Archivos privados
 > Los documentos de auditoría y las demos se excluyen del grafo (`.graphifyignore`) y de git (`.git/info/exclude`, solo en este equipo). El repo es público: no usar `git add -f` con ellos.
+
+## Iteración: proyecto MCP y agujero negro
+
+- **Proyecto MCP para CRM**: primero en `src/data.ts`, así que queda al centro por defecto. Portada ilustrada propia en `src/components/McpScene.tsx` (SVG animado, sin WebGL), también en el modal.
+- **Agujero negro**: shader en `src/pet/BlackHole.tsx`. `src/pet/ClaudePet.tsx` lleva la historia con cuatro fases: `free`, `in`, `out`, `docked`. Se activa según la posición del carrusel en pantalla.
+- **Estado compartido**: `html[data-clawd]` (`free`, `docked`, `hidden`). Si Clawd no está acoplado a la tarjeta central, se ve el Clawd en SVG.
+- **Formación** usa el título grande. Se agregaron Antigravity y n8n. El globo de texto ya no se sale de la pantalla.
+
+> [!note] Decisiones
+> La ilustración es original: la imagen de referencia tiene derechos de autor. El proyecto dice "CRM corporativo", sin empresa, cifras ni datos.
+
+Pendiente: probar con *prefers-reduced-motion* y publicar.

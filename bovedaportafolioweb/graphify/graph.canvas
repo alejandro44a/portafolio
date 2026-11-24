@@ -47,10 +47,19 @@
       "height": 60
     },
     {
+      "id": "n_src_components_noise_blends",
+      "type": "file",
+      "file": "BLENDS.md",
+      "x": 820,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
       "id": "n_src_app_claudepet",
       "type": "file",
       "file": "ClaudePet.md",
-      "x": 820,
+      "x": 1020,
       "y": 80,
       "width": 180,
       "height": 60
@@ -59,7 +68,7 @@
       "id": "n_src_sections_experience_experience",
       "type": "file",
       "file": "Experience().md",
-      "x": 1020,
+      "x": 1220,
       "y": 80,
       "width": 180,
       "height": 60
@@ -68,8 +77,8 @@
       "id": "n_src_sections_experience",
       "type": "file",
       "file": "Experience.tsx.md",
-      "x": 1220,
-      "y": 80,
+      "x": 20,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -77,7 +86,7 @@
       "id": "n_src_sections_footer_footer",
       "type": "file",
       "file": "Footer().md",
-      "x": 20,
+      "x": 220,
       "y": 160,
       "width": 180,
       "height": 60
@@ -86,7 +95,7 @@
       "id": "n_src_sections_footer",
       "type": "file",
       "file": "Footer.tsx.md",
-      "x": 220,
+      "x": 420,
       "y": 160,
       "width": 180,
       "height": 60
@@ -95,7 +104,7 @@
       "id": "n_src_sections_hero_hero",
       "type": "file",
       "file": "Hero().md",
-      "x": 420,
+      "x": 620,
       "y": 160,
       "width": 180,
       "height": 60
@@ -104,43 +113,43 @@
       "id": "n_src_sections_hero",
       "type": "file",
       "file": "Hero.tsx.md",
-      "x": 620,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_data_project",
-      "type": "file",
-      "file": "Project.md",
       "x": 820,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_projectcarousel_projectcarousel",
+      "id": "n_src_components_noise_noise",
       "type": "file",
-      "file": "ProjectCarousel().md",
+      "file": "Noise().md",
       "x": 1020,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_projectcarousel",
+      "id": "n_src_components_noise",
       "type": "file",
-      "file": "ProjectCarousel.tsx.md",
+      "file": "Noise.tsx.md",
       "x": 1220,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_projectcarousel_props",
+      "id": "n_src_components_noise_noiseblendmode",
       "type": "file",
-      "file": "Props.md",
+      "file": "NoiseBlendMode.md",
       "x": 20,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_noise_noiseprops",
+      "type": "file",
+      "file": "NoiseProps.md",
+      "x": 220,
       "y": 240,
       "width": 180,
       "height": 60
@@ -149,7 +158,7 @@
       "id": "n_src_sections_experience_row",
       "type": "file",
       "file": "Row().md",
-      "x": 220,
+      "x": 420,
       "y": 240,
       "width": 180,
       "height": 60
@@ -158,7 +167,7 @@
       "id": "n_src_components_sectiontitle_sectiontitle",
       "type": "file",
       "file": "SectionTitle().md",
-      "x": 420,
+      "x": 620,
       "y": 240,
       "width": 180,
       "height": 60
@@ -167,7 +176,7 @@
       "id": "n_src_components_sectiontitle",
       "type": "file",
       "file": "SectionTitle.tsx.md",
-      "x": 620,
+      "x": 820,
       "y": 240,
       "width": 180,
       "height": 60
@@ -176,7 +185,7 @@
       "id": "n_src_sections_skills_skills",
       "type": "file",
       "file": "Skills().md",
-      "x": 820,
+      "x": 1020,
       "y": 240,
       "width": 180,
       "height": 60
@@ -185,7 +194,7 @@
       "id": "n_src_sections_skills",
       "type": "file",
       "file": "Skills.tsx.md",
-      "x": 1020,
+      "x": 1220,
       "y": 240,
       "width": 180,
       "height": 60
@@ -194,8 +203,8 @@
       "id": "n_src_sections_topbar_topbar",
       "type": "file",
       "file": "TopBar().md",
-      "x": 1220,
-      "y": 240,
+      "x": 20,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -203,34 +212,16 @@
       "id": "n_src_sections_topbar",
       "type": "file",
       "file": "TopBar.tsx.md",
-      "x": 20,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_sections_work_work",
-      "type": "file",
-      "file": "Work().md",
       "x": 220,
       "y": 320,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_sections_work",
+      "id": "n_src_components_noise_clamp",
       "type": "file",
-      "file": "Work.tsx.md",
+      "file": "clamp().md",
       "x": 420,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_hooks_asset",
-      "type": "file",
-      "file": "asset().md",
-      "x": 620,
       "y": 320,
       "width": 180,
       "height": 60
@@ -239,7 +230,25 @@
       "id": "n_src_data",
       "type": "file",
       "file": "data.ts.md",
+      "x": 620,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_noise_drawhair",
+      "type": "file",
+      "file": "drawHair().md",
       "x": 820,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_noise_drawspeck",
+      "type": "file",
+      "file": "drawSpeck().md",
+      "x": 1020,
       "y": 320,
       "width": 180,
       "height": 60
@@ -248,7 +257,7 @@
       "id": "n_src_data_education",
       "type": "file",
       "file": "education.md",
-      "x": 1020,
+      "x": 1220,
       "y": 320,
       "width": 180,
       "height": 60
@@ -257,8 +266,17 @@
       "id": "n_src_data_experience",
       "type": "file",
       "file": "experience.md",
-      "x": 1220,
-      "y": 320,
+      "x": 20,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_noise_generator",
+      "type": "file",
+      "file": "generator().md",
+      "x": 220,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -266,7 +284,7 @@
       "id": "n_src_hooks",
       "type": "file",
       "file": "hooks.ts.md",
-      "x": 20,
+      "x": 420,
       "y": 400,
       "width": 180,
       "height": 60
@@ -275,7 +293,7 @@
       "id": "n_src_data_links",
       "type": "file",
       "file": "links.md",
-      "x": 220,
+      "x": 620,
       "y": 400,
       "width": 180,
       "height": 60
@@ -284,7 +302,7 @@
       "id": "n_src_main",
       "type": "file",
       "file": "main.tsx.md",
-      "x": 420,
+      "x": 820,
       "y": 400,
       "width": 180,
       "height": 60
@@ -293,7 +311,16 @@
       "id": "n_src_sections_topbar_navlinks",
       "type": "file",
       "file": "navLinks.md",
-      "x": 620,
+      "x": 1020,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_noise_painttile",
+      "type": "file",
+      "file": "paintTile().md",
+      "x": 1220,
       "y": 400,
       "width": 180,
       "height": 60
@@ -302,26 +329,8 @@
       "id": "n_src_data_profile",
       "type": "file",
       "file": "profile.md",
-      "x": 820,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_data_projects",
-      "type": "file",
-      "file": "projects.md",
-      "x": 1020,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_react",
-      "type": "file",
-      "file": "react.md",
-      "x": 1220,
-      "y": 400,
+      "x": 20,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -329,7 +338,7 @@
       "id": "n_src_data_skills",
       "type": "file",
       "file": "skills.md",
-      "x": 20,
+      "x": 220,
       "y": 480,
       "width": 180,
       "height": 60
@@ -338,7 +347,7 @@
       "id": "n_src_index",
       "type": "file",
       "file": "src_index.md",
-      "x": 220,
+      "x": 420,
       "y": 480,
       "width": 180,
       "height": 60
@@ -347,15 +356,6 @@
       "id": "n_src_data_stack",
       "type": "file",
       "file": "stack.md",
-      "x": 420,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_projectcarousel_usecardsize",
-      "type": "file",
-      "file": "useCardSize().md",
       "x": 620,
       "y": 480,
       "width": 180,
@@ -683,8 +683,8 @@
       "label": "Community 2",
       "x": 3020,
       "y": 0,
-      "width": 880,
-      "height": 520,
+      "width": 1100,
+      "height": 620,
       "color": "3"
     },
     {
@@ -706,10 +706,28 @@
       "height": 60
     },
     {
+      "id": "n_src_pet_blackhole_blackhole",
+      "type": "file",
+      "file": "BlackHole().md",
+      "x": 3440,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pet_blackhole",
+      "type": "file",
+      "file": "BlackHole.tsx.md",
+      "x": 3640,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
       "id": "n_src_pet_claudepet_click_lines",
       "type": "file",
       "file": "CLICK_LINES.md",
-      "x": 3440,
+      "x": 3840,
       "y": 80,
       "width": 180,
       "height": 60
@@ -718,8 +736,8 @@
       "id": "n_src_pet_claudepet_claudepet",
       "type": "file",
       "file": "ClaudePet().md",
-      "x": 3640,
-      "y": 80,
+      "x": 3040,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -727,7 +745,7 @@
       "id": "n_src_pet_claudepet",
       "type": "file",
       "file": "ClaudePet.tsx.md",
-      "x": 3040,
+      "x": 3240,
       "y": 160,
       "width": 180,
       "height": 60
@@ -736,7 +754,16 @@
       "id": "n_src_pet_claudepet_clawd",
       "type": "file",
       "file": "Clawd().md",
-      "x": 3240,
+      "x": 3440,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pet_claudepet_in",
+      "type": "file",
+      "file": "IN.md",
+      "x": 3640,
       "y": 160,
       "width": 180,
       "height": 60
@@ -745,8 +772,17 @@
       "id": "n_src_pet_claudepet_mode",
       "type": "file",
       "file": "Mode.md",
-      "x": 3440,
+      "x": 3840,
       "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pet_claudepet_out",
+      "type": "file",
+      "file": "OUT.md",
+      "x": 3040,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -754,8 +790,17 @@
       "id": "n_src_pet_claudepet_petstate",
       "type": "file",
       "file": "PetState.md",
-      "x": 3640,
-      "y": 160,
+      "x": 3240,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pet_blackhole_quad",
+      "type": "file",
+      "file": "Quad().md",
+      "x": 3440,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -763,7 +808,16 @@
       "id": "n_src_pet_claudepet_section_lines",
       "type": "file",
       "file": "SECTION_LINES.md",
-      "x": 3040,
+      "x": 3640,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pet_claudepet_story",
+      "type": "file",
+      "file": "Story.md",
+      "x": 3840,
       "y": 240,
       "width": 180,
       "height": 60
@@ -772,8 +826,26 @@
       "id": "n_src_pet_claudepet_bodygeometry",
       "type": "file",
       "file": "bodyGeometry.md",
+      "x": 3040,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pet_claudepet_clamp",
+      "type": "file",
+      "file": "clamp()_3.md",
       "x": 3240,
-      "y": 240,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_pet_claudepet_ease",
+      "type": "file",
+      "file": "ease().md",
+      "x": 3440,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -781,8 +853,8 @@
       "id": "n_src_pet_claudepet_now",
       "type": "file",
       "file": "now().md",
-      "x": 3440,
-      "y": 240,
+      "x": 3640,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -790,8 +862,8 @@
       "id": "n_src_pet_claudepet_pick",
       "type": "file",
       "file": "pick().md",
-      "x": 3640,
-      "y": 240,
+      "x": 3840,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -800,7 +872,7 @@
       "type": "file",
       "file": "readHidden().md",
       "x": 3040,
-      "y": 320,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -809,7 +881,7 @@
       "type": "file",
       "file": "three.md",
       "x": 3240,
-      "y": 320,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -818,7 +890,7 @@
       "type": "file",
       "file": "three@0.187.0.md",
       "x": 3440,
-      "y": 320,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -827,7 +899,7 @@
       "type": "file",
       "file": "writeHidden().md",
       "x": 3640,
-      "y": 320,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -835,7 +907,7 @@
       "id": "g3",
       "type": "group",
       "label": "shadcn & React Bits Config",
-      "x": 3980,
+      "x": 4200,
       "y": 0,
       "width": 1100,
       "height": 520,
@@ -845,7 +917,7 @@
       "id": "n_components_schema",
       "type": "file",
       "file": "$schema.md",
-      "x": 4000,
+      "x": 4220,
       "y": 80,
       "width": 180,
       "height": 60
@@ -854,7 +926,7 @@
       "id": "n_components_registries_react_bits",
       "type": "file",
       "file": "@react-bits.md",
-      "x": 4200,
+      "x": 4420,
       "y": 80,
       "width": 180,
       "height": 60
@@ -863,7 +935,7 @@
       "id": "n_components_aliases",
       "type": "file",
       "file": "aliases.md",
-      "x": 4400,
+      "x": 4620,
       "y": 80,
       "width": 180,
       "height": 60
@@ -872,7 +944,7 @@
       "id": "n_components_tailwind_basecolor",
       "type": "file",
       "file": "baseColor.md",
-      "x": 4600,
+      "x": 4820,
       "y": 80,
       "width": 180,
       "height": 60
@@ -881,7 +953,7 @@
       "id": "n_components_aliases_components",
       "type": "file",
       "file": "components.md",
-      "x": 4800,
+      "x": 5020,
       "y": 80,
       "width": 180,
       "height": 60
@@ -890,7 +962,7 @@
       "id": "n_components",
       "type": "file",
       "file": "components.json.md",
-      "x": 4000,
+      "x": 4220,
       "y": 160,
       "width": 180,
       "height": 60
@@ -899,7 +971,7 @@
       "id": "n_components_tailwind_config",
       "type": "file",
       "file": "config.md",
-      "x": 4200,
+      "x": 4420,
       "y": 160,
       "width": 180,
       "height": 60
@@ -908,7 +980,7 @@
       "id": "n_components_tailwind_css",
       "type": "file",
       "file": "css.md",
-      "x": 4400,
+      "x": 4620,
       "y": 160,
       "width": 180,
       "height": 60
@@ -917,7 +989,7 @@
       "id": "n_components_tailwind_cssvariables",
       "type": "file",
       "file": "cssVariables.md",
-      "x": 4600,
+      "x": 4820,
       "y": 160,
       "width": 180,
       "height": 60
@@ -926,7 +998,7 @@
       "id": "n_components_aliases_hooks",
       "type": "file",
       "file": "hooks.md",
-      "x": 4800,
+      "x": 5020,
       "y": 160,
       "width": 180,
       "height": 60
@@ -935,7 +1007,7 @@
       "id": "n_components_aliases_lib",
       "type": "file",
       "file": "lib.md",
-      "x": 4000,
+      "x": 4220,
       "y": 240,
       "width": 180,
       "height": 60
@@ -944,7 +1016,7 @@
       "id": "n_components_registries",
       "type": "file",
       "file": "registries.md",
-      "x": 4200,
+      "x": 4420,
       "y": 240,
       "width": 180,
       "height": 60
@@ -953,7 +1025,7 @@
       "id": "n_components_rsc",
       "type": "file",
       "file": "rsc.md",
-      "x": 4400,
+      "x": 4620,
       "y": 240,
       "width": 180,
       "height": 60
@@ -962,7 +1034,7 @@
       "id": "n_components_style",
       "type": "file",
       "file": "style.md",
-      "x": 4600,
+      "x": 4820,
       "y": 240,
       "width": 180,
       "height": 60
@@ -971,7 +1043,7 @@
       "id": "n_components_tailwind",
       "type": "file",
       "file": "tailwind.md",
-      "x": 4800,
+      "x": 5020,
       "y": 240,
       "width": 180,
       "height": 60
@@ -980,7 +1052,7 @@
       "id": "n_components_tsx",
       "type": "file",
       "file": "tsx.md",
-      "x": 4000,
+      "x": 4220,
       "y": 320,
       "width": 180,
       "height": 60
@@ -989,7 +1061,7 @@
       "id": "n_components_aliases_ui",
       "type": "file",
       "file": "ui.md",
-      "x": 4200,
+      "x": 4420,
       "y": 320,
       "width": 180,
       "height": 60
@@ -998,7 +1070,7 @@
       "id": "n_components_aliases_utils",
       "type": "file",
       "file": "utils.md",
-      "x": 4400,
+      "x": 4620,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1251,7 +1323,7 @@
     {
       "id": "n_src_components_clickspark_shapes",
       "type": "file",
-      "file": "SHAPES_1.md",
+      "file": "SHAPES_2.md",
       "x": 1640,
       "y": 1040,
       "width": 180,
@@ -1287,7 +1359,7 @@
     {
       "id": "n_src_components_clickspark_clamp",
       "type": "file",
-      "file": "clamp()_3.md",
+      "file": "clamp()_4.md",
       "x": 1640,
       "y": 1120,
       "width": 180,
@@ -1478,7 +1550,7 @@
       "id": "g7",
       "type": "group",
       "label": "Community 7",
-      "x": 3980,
+      "x": 4200,
       "y": 800,
       "width": 1320,
       "height": 620,
@@ -1488,7 +1560,7 @@
       "id": "n_ref_gsap_react",
       "type": "file",
       "file": "@gsapreact.md",
-      "x": 4000,
+      "x": 4220,
       "y": 880,
       "width": 180,
       "height": 60
@@ -1497,7 +1569,7 @@
       "id": "n_package_dependencies_gsap_react",
       "type": "file",
       "file": "@gsapreact@2.1.2.md",
-      "x": 4200,
+      "x": 4420,
       "y": 880,
       "width": 180,
       "height": 60
@@ -1506,7 +1578,7 @@
       "id": "n_src_components_splittext_default_from",
       "type": "file",
       "file": "DEFAULT_FROM.md",
-      "x": 4400,
+      "x": 4620,
       "y": 880,
       "width": 180,
       "height": 60
@@ -1515,7 +1587,7 @@
       "id": "n_src_components_splittext_default_to",
       "type": "file",
       "file": "DEFAULT_TO.md",
-      "x": 4600,
+      "x": 4820,
       "y": 880,
       "width": 180,
       "height": 60
@@ -1524,7 +1596,7 @@
       "id": "n_src_components_splittext_kick",
       "type": "file",
       "file": "Kick.md",
-      "x": 4800,
+      "x": 5020,
       "y": 880,
       "width": 180,
       "height": 60
@@ -1533,7 +1605,7 @@
       "id": "n_src_components_splittext_look",
       "type": "file",
       "file": "Look.md",
-      "x": 5000,
+      "x": 5220,
       "y": 880,
       "width": 180,
       "height": 60
@@ -1542,7 +1614,7 @@
       "id": "n_src_components_splittext_splittext",
       "type": "file",
       "file": "SplitText().md",
-      "x": 4000,
+      "x": 4220,
       "y": 960,
       "width": 180,
       "height": 60
@@ -1551,7 +1623,7 @@
       "id": "n_src_components_splittext",
       "type": "file",
       "file": "SplitText.tsx.md",
-      "x": 4200,
+      "x": 4420,
       "y": 960,
       "width": 180,
       "height": 60
@@ -1560,7 +1632,7 @@
       "id": "n_src_components_splittext_splittexteffect",
       "type": "file",
       "file": "SplitTextEffect.md",
-      "x": 4400,
+      "x": 4620,
       "y": 960,
       "width": 180,
       "height": 60
@@ -1569,7 +1641,7 @@
       "id": "n_src_components_splittext_splittextprops",
       "type": "file",
       "file": "SplitTextProps.md",
-      "x": 4600,
+      "x": 4820,
       "y": 960,
       "width": 180,
       "height": 60
@@ -1578,7 +1650,7 @@
       "id": "n_src_components_splittext_spring",
       "type": "file",
       "file": "Spring.md",
-      "x": 4800,
+      "x": 5020,
       "y": 960,
       "width": 180,
       "height": 60
@@ -1587,7 +1659,7 @@
       "id": "n_ref_clsx",
       "type": "file",
       "file": "clsx.md",
-      "x": 5000,
+      "x": 5220,
       "y": 960,
       "width": 180,
       "height": 60
@@ -1596,7 +1668,7 @@
       "id": "n_package_dependencies_clsx",
       "type": "file",
       "file": "clsx@2.1.1.md",
-      "x": 4000,
+      "x": 4220,
       "y": 1040,
       "width": 180,
       "height": 60
@@ -1605,7 +1677,7 @@
       "id": "n_src_lib_utils_cn",
       "type": "file",
       "file": "cn().md",
-      "x": 4200,
+      "x": 4420,
       "y": 1040,
       "width": 180,
       "height": 60
@@ -1614,7 +1686,7 @@
       "id": "n_package_dependencies",
       "type": "file",
       "file": "dependencies.md",
-      "x": 4400,
+      "x": 4620,
       "y": 1040,
       "width": 180,
       "height": 60
@@ -1623,7 +1695,7 @@
       "id": "n_src_components_splittext_fontsareloaded",
       "type": "file",
       "file": "fontsAreLoaded().md",
-      "x": 4600,
+      "x": 4820,
       "y": 1040,
       "width": 180,
       "height": 60
@@ -1632,7 +1704,7 @@
       "id": "n_src_components_splittext_geteffect",
       "type": "file",
       "file": "getEffect().md",
-      "x": 4800,
+      "x": 5020,
       "y": 1040,
       "width": 180,
       "height": 60
@@ -1641,7 +1713,7 @@
       "id": "n_ref_gsap",
       "type": "file",
       "file": "gsap.md",
-      "x": 5000,
+      "x": 5220,
       "y": 1040,
       "width": 180,
       "height": 60
@@ -1650,7 +1722,7 @@
       "id": "n_package_dependencies_gsap",
       "type": "file",
       "file": "gsap@3.15.1.md",
-      "x": 4000,
+      "x": 4220,
       "y": 1120,
       "width": 180,
       "height": 60
@@ -1659,7 +1731,7 @@
       "id": "n_ref_lucide_react",
       "type": "file",
       "file": "lucide-react.md",
-      "x": 4200,
+      "x": 4420,
       "y": 1120,
       "width": 180,
       "height": 60
@@ -1668,7 +1740,7 @@
       "id": "n_package_dependencies_lucide_react",
       "type": "file",
       "file": "lucide-react@1.77.0.md",
-      "x": 4400,
+      "x": 4620,
       "y": 1120,
       "width": 180,
       "height": 60
@@ -1677,7 +1749,7 @@
       "id": "n_ref_react_dom",
       "type": "file",
       "file": "react-dom.md",
-      "x": 4600,
+      "x": 4820,
       "y": 1120,
       "width": 180,
       "height": 60
@@ -1686,7 +1758,7 @@
       "id": "n_package_dependencies_react_dom",
       "type": "file",
       "file": "react-dom@19.3.1.md",
-      "x": 4800,
+      "x": 5020,
       "y": 1120,
       "width": 180,
       "height": 60
@@ -1695,7 +1767,7 @@
       "id": "n_package_dependencies_react",
       "type": "file",
       "file": "react@19.3.1.md",
-      "x": 5000,
+      "x": 5220,
       "y": 1120,
       "width": 180,
       "height": 60
@@ -1704,7 +1776,7 @@
       "id": "n_ref_tailwind_merge",
       "type": "file",
       "file": "tailwind-merge.md",
-      "x": 4000,
+      "x": 4220,
       "y": 1200,
       "width": 180,
       "height": 60
@@ -1713,7 +1785,7 @@
       "id": "n_package_dependencies_tailwind_merge",
       "type": "file",
       "file": "tailwind-merge@3.7.1.md",
-      "x": 4200,
+      "x": 4420,
       "y": 1200,
       "width": 180,
       "height": 60
@@ -1722,7 +1794,7 @@
       "id": "n_src_lib_utils",
       "type": "file",
       "file": "utils.ts.md",
-      "x": 4400,
+      "x": 4620,
       "y": 1200,
       "width": 180,
       "height": 60
@@ -1731,7 +1803,7 @@
       "id": "n_src_components_splittext_waveease",
       "type": "file",
       "file": "waveEase().md",
-      "x": 4600,
+      "x": 4820,
       "y": 1200,
       "width": 180,
       "height": 60
@@ -1839,7 +1911,7 @@
     {
       "id": "n_src_components_tiltedcard_clamp",
       "type": "file",
-      "file": "clamp()_4.md",
+      "file": "clamp()_5.md",
       "x": 420,
       "y": 1740,
       "width": 180,
@@ -2157,7 +2229,7 @@
       "id": "g11",
       "type": "group",
       "label": "LiquidChrome WebGL Shader",
-      "x": 3980,
+      "x": 4200,
       "y": 1500,
       "width": 880,
       "height": 420,
@@ -2167,7 +2239,7 @@
       "id": "n_src_components_liquidchrome_liquidchrome",
       "type": "file",
       "file": "LiquidChrome().md",
-      "x": 4000,
+      "x": 4220,
       "y": 1580,
       "width": 180,
       "height": 60
@@ -2176,7 +2248,7 @@
       "id": "n_src_components_liquidchrome",
       "type": "file",
       "file": "LiquidChrome.tsx.md",
-      "x": 4200,
+      "x": 4420,
       "y": 1580,
       "width": 180,
       "height": 60
@@ -2185,7 +2257,7 @@
       "id": "n_src_components_liquidchrome_liquidchromeprops",
       "type": "file",
       "file": "LiquidChromeProps.md",
-      "x": 4400,
+      "x": 4620,
       "y": 1580,
       "width": 180,
       "height": 60
@@ -2194,7 +2266,7 @@
       "id": "n_src_components_liquidchrome_program",
       "type": "file",
       "file": "Program.md",
-      "x": 4600,
+      "x": 4820,
       "y": 1580,
       "width": 180,
       "height": 60
@@ -2203,7 +2275,7 @@
       "id": "n_src_components_liquidchrome_settings",
       "type": "file",
       "file": "Settings.md",
-      "x": 4000,
+      "x": 4220,
       "y": 1660,
       "width": 180,
       "height": 60
@@ -2212,7 +2284,7 @@
       "id": "n_src_components_liquidchrome_stroke",
       "type": "file",
       "file": "Stroke.md",
-      "x": 4200,
+      "x": 4420,
       "y": 1660,
       "width": 180,
       "height": 60
@@ -2221,7 +2293,7 @@
       "id": "n_src_components_liquidchrome_target",
       "type": "file",
       "file": "Target.md",
-      "x": 4400,
+      "x": 4620,
       "y": 1660,
       "width": 180,
       "height": 60
@@ -2229,8 +2301,8 @@
     {
       "id": "n_src_components_liquidchrome_clamp",
       "type": "file",
-      "file": "clamp().md",
-      "x": 4600,
+      "file": "clamp()_1.md",
+      "x": 4820,
       "y": 1660,
       "width": 180,
       "height": 60
@@ -2239,7 +2311,7 @@
       "id": "n_src_components_liquidchrome_compile",
       "type": "file",
       "file": "compile().md",
-      "x": 4000,
+      "x": 4220,
       "y": 1740,
       "width": 180,
       "height": 60
@@ -2248,7 +2320,7 @@
       "id": "n_src_components_liquidchrome_link",
       "type": "file",
       "file": "link().md",
-      "x": 4200,
+      "x": 4420,
       "y": 1740,
       "width": 180,
       "height": 60
@@ -2257,7 +2329,7 @@
       "id": "n_src_components_liquidchrome_parsecolor",
       "type": "file",
       "file": "parseColor().md",
-      "x": 4400,
+      "x": 4620,
       "y": 1740,
       "width": 180,
       "height": 60
@@ -2265,100 +2337,145 @@
     {
       "id": "g12",
       "type": "group",
-      "label": "Noise Grain Overlay",
+      "label": "Community 12",
       "x": 0,
       "y": 2100,
       "width": 880,
-      "height": 420,
+      "height": 520,
       "color": "1"
     },
     {
-      "id": "n_src_components_noise_blends",
+      "id": "n_src_components_mcpscene_mcpscene",
       "type": "file",
-      "file": "BLENDS.md",
+      "file": "McpScene().md",
       "x": 20,
       "y": 2180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_noise_noise",
+      "id": "n_src_components_mcpscene",
       "type": "file",
-      "file": "Noise().md",
+      "file": "McpScene.tsx.md",
       "x": 220,
       "y": 2180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_noise",
+      "id": "n_src_data_project",
       "type": "file",
-      "file": "Noise.tsx.md",
+      "file": "Project.md",
       "x": 420,
       "y": 2180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_noise_noiseblendmode",
+      "id": "n_src_components_projectcarousel_projectcarousel",
       "type": "file",
-      "file": "NoiseBlendMode.md",
+      "file": "ProjectCarousel().md",
       "x": 620,
       "y": 2180,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_noise_noiseprops",
+      "id": "n_src_components_projectcarousel",
       "type": "file",
-      "file": "NoiseProps.md",
+      "file": "ProjectCarousel.tsx.md",
       "x": 20,
       "y": 2260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_noise_clamp",
+      "id": "n_src_components_projectcarousel_props",
       "type": "file",
-      "file": "clamp()_1.md",
+      "file": "Props.md",
       "x": 220,
       "y": 2260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_noise_drawhair",
+      "id": "n_src_components_mcpscene_segments",
       "type": "file",
-      "file": "drawHair().md",
+      "file": "SEGMENTS.md",
       "x": 420,
       "y": 2260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_noise_drawspeck",
+      "id": "n_src_sections_work_work",
       "type": "file",
-      "file": "drawSpeck().md",
+      "file": "Work().md",
       "x": 620,
       "y": 2260,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_noise_generator",
+      "id": "n_src_sections_work",
       "type": "file",
-      "file": "generator().md",
+      "file": "Work.tsx.md",
       "x": 20,
       "y": 2340,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_noise_painttile",
+      "id": "n_src_hooks_asset",
       "type": "file",
-      "file": "paintTile().md",
+      "file": "asset().md",
       "x": 220,
       "y": 2340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_data_projects",
+      "type": "file",
+      "file": "projects.md",
+      "x": 420,
+      "y": 2340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_mcpscene_pt",
+      "type": "file",
+      "file": "pt().md",
+      "x": 620,
+      "y": 2340,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_react",
+      "type": "file",
+      "file": "react.md",
+      "x": 20,
+      "y": 2420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_mcpscene_shapes",
+      "type": "file",
+      "file": "shapes.md",
+      "x": 220,
+      "y": 2420,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_projectcarousel_usecardsize",
+      "type": "file",
+      "file": "useCardSize().md",
+      "x": 420,
+      "y": 2420,
       "width": 180,
       "height": 60
     },
@@ -2384,7 +2501,7 @@
     {
       "id": "n_src_components_spotlightcard_shapes",
       "type": "file",
-      "file": "SHAPES.md",
+      "file": "SHAPES_1.md",
       "x": 1840,
       "y": 2180,
       "width": 180,
@@ -2539,7 +2656,7 @@
       "id": "g16",
       "type": "group",
       "label": "Community 16",
-      "x": 3980,
+      "x": 4200,
       "y": 2100,
       "width": 600,
       "height": 400,
@@ -2549,7 +2666,7 @@
       "id": "n_claude_b\u00f3veda_de_obsidian_bovedaportafolioweb",
       "type": "file",
       "file": "B\u00f3veda de Obsidian (`bovedaportafolioweb`).md",
-      "x": 4000,
+      "x": 4220,
       "y": 2180,
       "width": 180,
       "height": 60
@@ -2558,7 +2675,7 @@
       "id": "n_claude",
       "type": "file",
       "file": "CLAUDE.md",
-      "x": 4200,
+      "x": 4420,
       "y": 2180,
       "width": 180,
       "height": 60
@@ -2567,7 +2684,7 @@
       "id": "n_claude_memoria_en_grafos_graphify_obligatorio",
       "type": "file",
       "file": "Memoria en grafos (graphify) \u2014 obligatorio.md",
-      "x": 4000,
+      "x": 4220,
       "y": 2260,
       "width": 180,
       "height": 60
@@ -2576,7 +2693,7 @@
       "id": "n_claude_portafolio_web_alejandro_abrego",
       "type": "file",
       "file": "Portafolio web \u2014 Alejandro Abrego.md",
-      "x": 4200,
+      "x": 4420,
       "y": 2260,
       "width": 180,
       "height": 60
@@ -2584,27 +2701,15 @@
   ],
   "edges": [
     {
-      "id": "e_src_components_projectcarousel_src_components_projectcarousel_props",
-      "fromNode": "n_src_components_projectcarousel",
-      "toNode": "n_src_components_projectcarousel_props",
+      "id": "e_src_components_noise_src_components_noise_noiseblendmode",
+      "fromNode": "n_src_components_noise",
+      "toNode": "n_src_components_noise_noiseblendmode",
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_components_projectcarousel_src_data_project",
-      "fromNode": "n_src_components_projectcarousel",
-      "toNode": "n_src_data_project",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_work_src_data_project",
-      "fromNode": "n_src_sections_work",
-      "toNode": "n_src_data_project",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_data_src_data_project",
-      "fromNode": "n_src_data",
-      "toNode": "n_src_data_project",
+      "id": "e_src_components_noise_src_components_noise_noiseprops",
+      "fromNode": "n_src_components_noise",
+      "toNode": "n_src_components_noise_noiseprops",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -2656,15 +2761,27 @@
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_components_noise_src_components_noise_noiseblendmode",
-      "fromNode": "n_src_components_noise",
-      "toNode": "n_src_components_noise_noiseblendmode",
+      "id": "e_src_components_projectcarousel_src_components_projectcarousel_props",
+      "fromNode": "n_src_components_projectcarousel",
+      "toNode": "n_src_components_projectcarousel_props",
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_components_noise_src_components_noise_noiseprops",
-      "fromNode": "n_src_components_noise",
-      "toNode": "n_src_components_noise_noiseprops",
+      "id": "e_src_components_projectcarousel_src_data_project",
+      "fromNode": "n_src_components_projectcarousel",
+      "toNode": "n_src_data_project",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_work_src_data_project",
+      "fromNode": "n_src_sections_work",
+      "toNode": "n_src_data_project",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_data_src_data_project",
+      "fromNode": "n_src_data",
+      "toNode": "n_src_data_project",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -2701,6 +2818,12 @@
       "id": "e_src_pet_claudepet_src_pet_claudepet_petstate",
       "fromNode": "n_src_pet_claudepet",
       "toNode": "n_src_pet_claudepet_petstate",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_claudepet_src_pet_claudepet_story",
+      "fromNode": "n_src_pet_claudepet",
+      "toNode": "n_src_pet_claudepet_story",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -2968,33 +3091,81 @@
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_components_projectcarousel_projectcarousel_src_hooks_asset",
-      "fromNode": "n_src_components_projectcarousel_projectcarousel",
-      "toNode": "n_src_hooks_asset",
+      "id": "e_src_components_noise_noise_src_components_noise_clamp",
+      "fromNode": "n_src_components_noise_noise",
+      "toNode": "n_src_components_noise_clamp",
       "label": "calls [EXTRACTED]"
     },
     {
-      "id": "e_src_components_projectcarousel_projectcarousel_src_components_projectcarousel_usecardsize",
-      "fromNode": "n_src_components_projectcarousel_projectcarousel",
-      "toNode": "n_src_components_projectcarousel_usecardsize",
+      "id": "e_src_components_noise_painttile_src_components_noise_clamp",
+      "fromNode": "n_src_components_noise_painttile",
+      "toNode": "n_src_components_noise_clamp",
       "label": "calls [EXTRACTED]"
     },
     {
-      "id": "e_src_sections_work_work_src_components_projectcarousel_projectcarousel",
-      "fromNode": "n_src_sections_work_work",
-      "toNode": "n_src_components_projectcarousel_projectcarousel",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_projectcarousel_src_components_projectcarousel_projectcarousel",
-      "fromNode": "n_src_components_projectcarousel",
-      "toNode": "n_src_components_projectcarousel_projectcarousel",
+      "id": "e_src_components_noise_src_components_noise_clamp",
+      "fromNode": "n_src_components_noise",
+      "toNode": "n_src_components_noise_clamp",
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_components_projectcarousel_src_components_projectcarousel_usecardsize",
-      "fromNode": "n_src_components_projectcarousel",
-      "toNode": "n_src_components_projectcarousel_usecardsize",
+      "id": "e_src_components_noise_noise_src_components_noise_drawhair",
+      "fromNode": "n_src_components_noise_noise",
+      "toNode": "n_src_components_noise_drawhair",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_noise_src_components_noise_drawhair",
+      "fromNode": "n_src_components_noise",
+      "toNode": "n_src_components_noise_drawhair",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_noise_noise_src_components_noise_drawspeck",
+      "fromNode": "n_src_components_noise_noise",
+      "toNode": "n_src_components_noise_drawspeck",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_noise_src_components_noise_drawspeck",
+      "fromNode": "n_src_components_noise",
+      "toNode": "n_src_components_noise_drawspeck",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_noise_painttile_src_components_noise_generator",
+      "fromNode": "n_src_components_noise_painttile",
+      "toNode": "n_src_components_noise_generator",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_noise_src_components_noise_generator",
+      "fromNode": "n_src_components_noise",
+      "toNode": "n_src_components_noise_generator",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_noise_noise_src_components_noise_painttile",
+      "fromNode": "n_src_components_noise_noise",
+      "toNode": "n_src_components_noise_painttile",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_components_noise_noise",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_components_noise_noise",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_noise_src_components_noise_noise",
+      "fromNode": "n_src_components_noise",
+      "toNode": "n_src_components_noise_noise",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_noise_src_components_noise_painttile",
+      "fromNode": "n_src_components_noise",
+      "toNode": "n_src_components_noise_painttile",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -3019,42 +3190,6 @@
       "id": "e_src_components_sectiontitle_src_components_sectiontitle_sectiontitle",
       "fromNode": "n_src_components_sectiontitle",
       "toNode": "n_src_components_sectiontitle_sectiontitle",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_about_about_src_hooks_asset",
-      "fromNode": "n_src_sections_about_about",
-      "toNode": "n_src_hooks_asset",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_work_work_src_hooks_asset",
-      "fromNode": "n_src_sections_work_work",
-      "toNode": "n_src_hooks_asset",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_projectcarousel_src_hooks_asset",
-      "fromNode": "n_src_components_projectcarousel",
-      "toNode": "n_src_hooks_asset",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_about_src_hooks_asset",
-      "fromNode": "n_src_sections_about",
-      "toNode": "n_src_hooks_asset",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_work_src_hooks_asset",
-      "fromNode": "n_src_sections_work",
-      "toNode": "n_src_hooks_asset",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_hooks_src_hooks_asset",
-      "fromNode": "n_src_hooks",
-      "toNode": "n_src_hooks_asset",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -3098,6 +3233,12 @@
       "fromNode": "n_src_hooks",
       "toNode": "n_src_hooks_useclock",
       "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_about_about_src_hooks_asset",
+      "fromNode": "n_src_sections_about_about",
+      "toNode": "n_src_hooks_asset",
+      "label": "calls [EXTRACTED]"
     },
     {
       "id": "e_src_sections_about_about_src_components_splittext_splittext",
@@ -3232,24 +3373,6 @@
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_sections_work_work_src_components_tiltedcard_tiltedcard",
-      "fromNode": "n_src_sections_work_work",
-      "toNode": "n_src_components_tiltedcard_tiltedcard",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_app_src_sections_work_work",
-      "fromNode": "n_src_app",
-      "toNode": "n_src_sections_work_work",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_work_src_sections_work_work",
-      "fromNode": "n_src_sections_work",
-      "toNode": "n_src_sections_work_work",
-      "label": "contains [EXTRACTED]"
-    },
-    {
       "id": "e_src_components_scrollvelocity_scrollvelocity_src_components_scrollvelocity_velocitytext",
       "fromNode": "n_src_components_scrollvelocity_scrollvelocity",
       "toNode": "n_src_components_scrollvelocity_velocitytext",
@@ -3364,81 +3487,129 @@
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_components_noise_noise_src_components_noise_clamp",
-      "fromNode": "n_src_components_noise_noise",
-      "toNode": "n_src_components_noise_clamp",
+      "id": "e_src_components_projectcarousel_projectcarousel_src_components_mcpscene_mcpscene",
+      "fromNode": "n_src_components_projectcarousel_projectcarousel",
+      "toNode": "n_src_components_mcpscene_mcpscene",
       "label": "calls [EXTRACTED]"
     },
     {
-      "id": "e_src_components_noise_painttile_src_components_noise_clamp",
-      "fromNode": "n_src_components_noise_painttile",
-      "toNode": "n_src_components_noise_clamp",
+      "id": "e_src_sections_work_work_src_components_mcpscene_mcpscene",
+      "fromNode": "n_src_sections_work_work",
+      "toNode": "n_src_components_mcpscene_mcpscene",
       "label": "calls [EXTRACTED]"
     },
     {
-      "id": "e_src_components_noise_src_components_noise_clamp",
-      "fromNode": "n_src_components_noise",
-      "toNode": "n_src_components_noise_clamp",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_noise_noise_src_components_noise_drawhair",
-      "fromNode": "n_src_components_noise_noise",
-      "toNode": "n_src_components_noise_drawhair",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_noise_src_components_noise_drawhair",
-      "fromNode": "n_src_components_noise",
-      "toNode": "n_src_components_noise_drawhair",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_noise_noise_src_components_noise_drawspeck",
-      "fromNode": "n_src_components_noise_noise",
-      "toNode": "n_src_components_noise_drawspeck",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_noise_src_components_noise_drawspeck",
-      "fromNode": "n_src_components_noise",
-      "toNode": "n_src_components_noise_drawspeck",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_noise_painttile_src_components_noise_generator",
-      "fromNode": "n_src_components_noise_painttile",
-      "toNode": "n_src_components_noise_generator",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_noise_src_components_noise_generator",
-      "fromNode": "n_src_components_noise",
-      "toNode": "n_src_components_noise_generator",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_noise_noise_src_components_noise_painttile",
-      "fromNode": "n_src_components_noise_noise",
-      "toNode": "n_src_components_noise_painttile",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_app_src_components_noise_noise",
-      "fromNode": "n_src_app",
-      "toNode": "n_src_components_noise_noise",
+      "id": "e_src_components_projectcarousel_src_components_mcpscene_mcpscene",
+      "fromNode": "n_src_components_projectcarousel",
+      "toNode": "n_src_components_mcpscene_mcpscene",
       "label": "imports [EXTRACTED]"
     },
     {
-      "id": "e_src_components_noise_src_components_noise_noise",
-      "fromNode": "n_src_components_noise",
-      "toNode": "n_src_components_noise_noise",
+      "id": "e_src_sections_work_src_components_mcpscene_mcpscene",
+      "fromNode": "n_src_sections_work",
+      "toNode": "n_src_components_mcpscene_mcpscene",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_mcpscene_src_components_mcpscene_mcpscene",
+      "fromNode": "n_src_components_mcpscene",
+      "toNode": "n_src_components_mcpscene_mcpscene",
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_components_noise_src_components_noise_painttile",
-      "fromNode": "n_src_components_noise",
-      "toNode": "n_src_components_noise_painttile",
+      "id": "e_src_components_mcpscene_shapes_src_components_mcpscene_pt",
+      "fromNode": "n_src_components_mcpscene_shapes",
+      "toNode": "n_src_components_mcpscene_pt",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_mcpscene_src_components_mcpscene_pt",
+      "fromNode": "n_src_components_mcpscene",
+      "toNode": "n_src_components_mcpscene_pt",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_projectcarousel_projectcarousel_src_hooks_asset",
+      "fromNode": "n_src_components_projectcarousel_projectcarousel",
+      "toNode": "n_src_hooks_asset",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_projectcarousel_projectcarousel_src_components_projectcarousel_usecardsize",
+      "fromNode": "n_src_components_projectcarousel_projectcarousel",
+      "toNode": "n_src_components_projectcarousel_usecardsize",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_work_work_src_components_projectcarousel_projectcarousel",
+      "fromNode": "n_src_sections_work_work",
+      "toNode": "n_src_components_projectcarousel_projectcarousel",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_work_src_components_projectcarousel_projectcarousel",
+      "fromNode": "n_src_sections_work",
+      "toNode": "n_src_components_projectcarousel_projectcarousel",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_projectcarousel_src_components_projectcarousel_projectcarousel",
+      "fromNode": "n_src_components_projectcarousel",
+      "toNode": "n_src_components_projectcarousel_projectcarousel",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_projectcarousel_src_components_projectcarousel_usecardsize",
+      "fromNode": "n_src_components_projectcarousel",
+      "toNode": "n_src_components_projectcarousel_usecardsize",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_work_work_src_hooks_asset",
+      "fromNode": "n_src_sections_work_work",
+      "toNode": "n_src_hooks_asset",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_projectcarousel_src_hooks_asset",
+      "fromNode": "n_src_components_projectcarousel",
+      "toNode": "n_src_hooks_asset",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_about_src_hooks_asset",
+      "fromNode": "n_src_sections_about",
+      "toNode": "n_src_hooks_asset",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_work_src_hooks_asset",
+      "fromNode": "n_src_sections_work",
+      "toNode": "n_src_hooks_asset",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_src_hooks_asset",
+      "fromNode": "n_src_hooks",
+      "toNode": "n_src_hooks_asset",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_work_work_src_components_tiltedcard_tiltedcard",
+      "fromNode": "n_src_sections_work_work",
+      "toNode": "n_src_components_tiltedcard_tiltedcard",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_sections_work_work",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_sections_work_work",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_work_src_sections_work_work",
+      "fromNode": "n_src_sections_work",
+      "toNode": "n_src_sections_work_work",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -3476,6 +3647,54 @@
       "fromNode": "n_src_components_spotlightcard",
       "toNode": "n_src_components_spotlightcard_spotlightcard",
       "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_blackhole_blackhole_src_pet_blackhole_quad",
+      "fromNode": "n_src_pet_blackhole_blackhole",
+      "toNode": "n_src_pet_blackhole_quad",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_claudepet_claudepet_src_pet_blackhole_blackhole",
+      "fromNode": "n_src_pet_claudepet_claudepet",
+      "toNode": "n_src_pet_blackhole_blackhole",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_claudepet_src_pet_blackhole_blackhole",
+      "fromNode": "n_src_pet_claudepet",
+      "toNode": "n_src_pet_blackhole_blackhole",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_blackhole_src_pet_blackhole_blackhole",
+      "fromNode": "n_src_pet_blackhole",
+      "toNode": "n_src_pet_blackhole_blackhole",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_blackhole_src_pet_blackhole_quad",
+      "fromNode": "n_src_pet_blackhole",
+      "toNode": "n_src_pet_blackhole_quad",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_claudepet_claudepet_src_pet_claudepet_clamp",
+      "fromNode": "n_src_pet_claudepet_claudepet",
+      "toNode": "n_src_pet_claudepet_clamp",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_claudepet_src_pet_claudepet_clamp",
+      "fromNode": "n_src_pet_claudepet",
+      "toNode": "n_src_pet_claudepet_clamp",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_claudepet_claudepet_src_pet_claudepet_ease",
+      "fromNode": "n_src_pet_claudepet_claudepet",
+      "toNode": "n_src_pet_claudepet_ease",
+      "label": "calls [EXTRACTED]"
     },
     {
       "id": "e_src_pet_claudepet_claudepet_src_pet_claudepet_pick",
@@ -3517,6 +3736,12 @@
       "id": "e_src_pet_claudepet_src_pet_claudepet_clawd",
       "fromNode": "n_src_pet_claudepet",
       "toNode": "n_src_pet_claudepet_clawd",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_pet_claudepet_src_pet_claudepet_ease",
+      "fromNode": "n_src_pet_claudepet",
+      "toNode": "n_src_pet_claudepet_ease",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -3674,114 +3899,6 @@
       "fromNode": "n_src_components_clickspark_clickspark",
       "toNode": "n_src_components_clickspark_tocolors",
       "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_clickspark_src_components_clickspark_tocolors",
-      "fromNode": "n_src_components_clickspark",
-      "toNode": "n_src_components_clickspark_tocolors",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_decryptedtext_src_components_decryptedtext_advance",
-      "fromNode": "n_src_components_decryptedtext_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_advance",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_src_components_decryptedtext_advance",
-      "fromNode": "n_src_components_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_advance",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_decryptedtext_src_components_decryptedtext_isspace",
-      "fromNode": "n_src_components_decryptedtext_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_isspace",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_decryptedtext_src_components_decryptedtext_readfont",
-      "fromNode": "n_src_components_decryptedtext_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_readfont",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_decryptedtext_src_components_decryptedtext_prefersreducedmotion",
-      "fromNode": "n_src_components_decryptedtext_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_prefersreducedmotion",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_decryptedtext_src_components_decryptedtext_flipframes",
-      "fromNode": "n_src_components_decryptedtext_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_flipframes",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_hero_src_components_decryptedtext_decryptedtext",
-      "fromNode": "n_src_sections_hero",
-      "toNode": "n_src_components_decryptedtext_decryptedtext",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_src_components_decryptedtext_decryptedtext",
-      "fromNode": "n_src_components_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_decryptedtext",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_src_components_decryptedtext_flipframes",
-      "fromNode": "n_src_components_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_flipframes",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_src_components_decryptedtext_isspace",
-      "fromNode": "n_src_components_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_isspace",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_src_components_decryptedtext_prefersreducedmotion",
-      "fromNode": "n_src_components_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_prefersreducedmotion",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_decryptedtext_src_components_decryptedtext_readfont",
-      "fromNode": "n_src_components_decryptedtext",
-      "toNode": "n_src_components_decryptedtext_readfont",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_splittext_src_components_splittext_fontsareloaded",
-      "fromNode": "n_src_components_splittext",
-      "toNode": "n_src_components_splittext_fontsareloaded",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_splittext_splittext_src_components_splittext_fontsareloaded",
-      "fromNode": "n_src_components_splittext_splittext",
-      "toNode": "n_src_components_splittext_fontsareloaded",
-      "label": "indirect_call [INFERRED]"
-    },
-    {
-      "id": "e_src_components_splittext_splittext_src_components_splittext_geteffect",
-      "fromNode": "n_src_components_splittext_splittext",
-      "toNode": "n_src_components_splittext_geteffect",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_splittext_src_components_splittext_geteffect",
-      "fromNode": "n_src_components_splittext",
-      "toNode": "n_src_components_splittext_geteffect",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_splittext_geteffect_src_components_splittext_waveease",
-      "fromNode": "n_src_components_splittext_geteffect",
-      "toNode": "n_src_components_splittext_waveease",
-      "label": "indirect_call [INFERRED]"
     }
   ]
 }

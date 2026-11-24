@@ -45,14 +45,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_App Shell & Sections]]
 - 7 edges to [[_COMMUNITY_Dev Toolchain]]
+- 6 edges to [[_COMMUNITY_App Shell & Sections]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
 - [[dependencies]] - degree 11, connects to 3 communities
+- [[SplitText.tsx]] - degree 16, connects to 2 communities
 - [[react-dom]] - degree 3, connects to 2 communities
-- [[SplitText.tsx]] - degree 16, connects to 1 community
 - [[SplitText()]] - degree 6, connects to 1 community
 - [[clsx]] - degree 3, connects to 1 community

@@ -15,7 +15,7 @@ tags:
 - [[Hero()]] - `calls` [EXTRACTED]
 - [[Hero.tsx]] - `imports` [EXTRACTED]
 - [[LiquidChrome.tsx]] - `contains` [EXTRACTED]
-- [[clamp()]] - `calls` [EXTRACTED]
+- [[clamp()_1]] - `calls` [EXTRACTED]
 - [[link()]] - `calls` [EXTRACTED]
 - [[parseColor()]] - `calls` [EXTRACTED]
 
