@@ -85,7 +85,7 @@ export const experience = [
 export const skills = [
   { title: 'Lenguajes', items: ['Java', 'Kotlin', 'Dart', 'TypeScript', 'JavaScript', 'Python', 'C', 'C++', 'C#'] },
   { title: 'Frameworks & Tools', items: ['React', 'Flutter', 'Firebase', 'KorGE', 'Git', 'OpenCV'] },
-  { title: 'IA & Automatización', items: ['Claude Code', 'Codex', 'Antigravity', 'n8n', 'Servidores MCP', 'Automatización con IA', 'Diseño de prompts', 'Skills y agentes'] },
+  { title: 'IA & Automatización', items: ['Claude Code', 'Codex', 'Antigravity', 'n8n', 'Servidores MCP', 'Integración de APIs', 'Automatización con IA', 'Diseño de prompts', 'Skills y agentes'] },
   { title: 'CRM & Soporte', items: ['SugarCRM', 'Gestión de usuarios', 'Tickets y soporte', 'Reportes', 'Capacitación'] },
   { title: 'Datos', items: ['SQL', 'Modelado de tablas', 'Power BI', 'Excel'] },
   { title: 'Humanas', items: ['Trabajo en equipo', 'Comunicación', 'Adaptabilidad', 'Resolución de problemas'] },
