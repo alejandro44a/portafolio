@@ -32,3 +32,9 @@ Archivos: `src/data.ts`, `src/sections/` (About, Experience, Footer, Skills, Top
 > La ilustración es original: la imagen de referencia tiene derechos de autor. El proyecto dice "CRM corporativo", sin empresa, cifras ni datos.
 
 Pendiente: probar con *prefers-reduced-motion* y publicar.
+
+## Iteración: textos
+
+- Trayectoria en orden CTR Scientific → Banorte → Amazon.
+- Titular de Sobre mí: "apasionado por las nuevas tecnologías, la IA y el desarrollo de software". Interlineado un poco mayor para que los acentos no choquen y "./desde 2022" sin cortes.
+- Descripción del MCP en primera persona ("Desarrollé un servidor…").

@@ -47,7 +47,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[ClaudePet.tsx]] - degree 23, connects to 2 communities
+- [[ClaudePet.tsx]] - degree 22, connects to 2 communities
 - [[BlackHole.tsx]] - degree 6, connects to 1 community
 - [[@react-threefiber]] - degree 4, connects to 1 community
 - [[three]] - degree 4, connects to 1 community

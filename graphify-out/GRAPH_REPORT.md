@@ -1,17 +1,17 @@
 # Graph Report - portafoliowebalejandroabrego  (2026-11-23)
 
 ## Corpus Check
-- 31 files · ~25,231 words
+- 31 files · ~25,241 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .css 1)
 
 ## Summary
-- 282 nodes · 469 edges · 16 communities
+- 282 nodes · 468 edges · 16 communities
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.83)
 - Token cost: 68,091 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c144de60`
+- Built from commit: `d43c315a`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -41,21 +41,21 @@
 5. `DecryptedText()` - 9 edges
 6. `Work()` - 8 edges
 7. `ClickSpark` - 8 edges
-8. `asset()` - 7 edges
+8. `Noise()` - 7 edges
 9. `useClock()` - 7 edges
 10. `Hero()` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `App()` --calls--> `Work()`  [EXTRACTED]
-  src/App.tsx → src/sections/Work.tsx
-- `Work()` --calls--> `SectionTitle()`  [EXTRACTED]
-  src/sections/Work.tsx → src/components/SectionTitle.tsx
-- `Work()` --calls--> `TiltedCard()`  [EXTRACTED]
-  src/sections/Work.tsx → src/components/TiltedCard.tsx
-- `App()` --calls--> `ClickSpark`  [EXTRACTED]
-  src/App.tsx → src/components/ClickSpark.tsx
+- `About()` --calls--> `ScrollVelocity()`  [EXTRACTED]
+  src/sections/About.tsx → src/components/ScrollVelocity.tsx
+- `About()` --calls--> `SplitText()`  [EXTRACTED]
+  src/sections/About.tsx → src/components/SplitText.tsx
 - `About()` --calls--> `asset()`  [EXTRACTED]
   src/sections/About.tsx → src/hooks.ts
+- `App()` --calls--> `ClickSpark`  [EXTRACTED]
+  src/App.tsx → src/components/ClickSpark.tsx
+- `App()` --calls--> `Work()`  [EXTRACTED]
+  src/App.tsx → src/sections/Work.tsx
 
 ## Import Cycles
 - None detected.
@@ -74,7 +74,7 @@ Cohesion: 0.08
 Nodes (30): devDependencies, gh-pages@^6.3.0, tailwindcss@^4.3.5, @tailwindcss/vite@^4.3.5, @types/node@^26.6.6, @types/react@^19.3.0, @types/react-dom@^19.3.0, @types/three@^0.187.0 (+22 more)
 
 ### Community 2 - "ClaudePet.tsx"
-Cohesion: 0.13
+Cohesion: 0.12
 Nodes (22): @react-three/fiber@^9.8.2, three@^0.187.0, @react-three/fiber, three, BlackHole(), Quad(), bodyGeometry, clamp() (+14 more)
 
 ### Community 3 - "shadcn & React Bits Config"
@@ -147,6 +147,6 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `Dev Toolchain` be split into smaller, more focused modules?**
   _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
 - **Should `ClaudePet.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.12681159420289856 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.12318840579710146 - nodes in this community are weakly interconnected._
 - **Should `shadcn & React Bits Config` be split into smaller, more focused modules?**
   _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._

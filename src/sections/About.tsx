@@ -8,7 +8,7 @@ export default function About() {
     <section id="about" className="relative px-4 py-28 sm:px-6">
       <p className="mb-10 text-bone/60">Sobre Alejandro Abrego</p>
 
-      <h2 className="display mx-auto max-w-6xl text-center text-[9vw] leading-[0.9] sm:text-[6.4vw]">
+      <h2 className="display mx-auto max-w-6xl text-center text-[9vw] leading-none sm:text-[6.4vw]">
         Soy
         <img
           src={asset('profile.jpg')}
@@ -16,8 +16,8 @@ export default function About() {
           className="mx-[0.12em] inline-block h-[0.8em] w-[0.8em] rounded-full object-cover align-[-0.08em] grayscale transition hover:grayscale-0"
         />
         Alejandro, ingeniero de software en formación
-        <span className="text-bone/50"> ./desde 2022 </span>
-        apasionado por crear apps rápidas, interactivas y memorables.
+        {' '}<span className="whitespace-nowrap text-bone/50">./desde 2022</span>{' '}
+        apasionado por las nuevas tecnologías, la IA y el desarrollo de software.
       </h2>
 
       <div className="mx-auto mt-20 grid max-w-6xl gap-10 md:grid-cols-3">

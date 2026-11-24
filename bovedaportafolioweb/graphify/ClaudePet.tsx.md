@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[@react-threefiber]] - `imports_from` [EXTRACTED]
 - [[App.tsx]] - `dynamic_import` [EXTRACTED]
-- [[BlackHole()]] - `imports` [EXTRACTED]
 - [[BlackHole.tsx]] - `imports_from` [EXTRACTED]
 - [[CLICK_LINES]] - `contains` [EXTRACTED]
 - [[ClaudePet]] - `imports_from` [EXTRACTED]

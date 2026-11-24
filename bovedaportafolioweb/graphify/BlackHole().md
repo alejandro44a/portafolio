@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[BlackHole.tsx]] - `contains` [EXTRACTED]
 - [[ClaudePet()]] - `calls` [EXTRACTED]
-- [[ClaudePet.tsx]] - `imports` [EXTRACTED]
 - [[Quad()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

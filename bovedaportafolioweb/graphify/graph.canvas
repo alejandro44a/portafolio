@@ -3661,12 +3661,6 @@
       "label": "calls [EXTRACTED]"
     },
     {
-      "id": "e_src_pet_claudepet_src_pet_blackhole_blackhole",
-      "fromNode": "n_src_pet_claudepet",
-      "toNode": "n_src_pet_blackhole_blackhole",
-      "label": "imports [EXTRACTED]"
-    },
-    {
       "id": "e_src_pet_blackhole_src_pet_blackhole_blackhole",
       "fromNode": "n_src_pet_blackhole",
       "toNode": "n_src_pet_blackhole_blackhole",
@@ -3899,6 +3893,12 @@
       "fromNode": "n_src_components_clickspark_clickspark",
       "toNode": "n_src_components_clickspark_tocolors",
       "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_clickspark_src_components_clickspark_tocolors",
+      "fromNode": "n_src_components_clickspark",
+      "toNode": "n_src_components_clickspark_tocolors",
+      "label": "contains [EXTRACTED]"
     }
   ]
 }

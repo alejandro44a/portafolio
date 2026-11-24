@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "src/data.ts": {
-    "mtime": 1795495371.5543618,
-    "seen": 1795495503.674045,
-    "ast_hash": "98d1fe76a3169285642e5cbac73ee6d5",
+    "mtime": 1795495972.334824,
+    "seen": 1795496019.6836262,
+    "ast_hash": "fa32b765ed2179c850ae9ba6b60e7f47",
     "semantic_hash": ""
   },
   "src/hooks.ts": {
@@ -96,15 +96,15 @@
     "semantic_hash": ""
   },
   "src/pet/ClaudePet.tsx": {
-    "mtime": 1795495371.5663474,
-    "seen": 1795495503.6740534,
-    "ast_hash": "0a4c989f57b0d3cc1036c294a6ce1a29",
+    "mtime": 1795495972.3378232,
+    "seen": 1795496019.6836383,
+    "ast_hash": "78b58cc89039ea97580bebb1ea59c0a1",
     "semantic_hash": ""
   },
   "src/sections/About.tsx": {
-    "mtime": 1795494408.3804574,
-    "seen": 1795494492.9720652,
-    "ast_hash": "1fbf486dc5d1c74fbd8fdfe72be9ad93",
+    "mtime": 1795495998.78072,
+    "seen": 1795496019.68364,
+    "ast_hash": "ba2908956146c6b565d5dc9f63dd03ec",
     "semantic_hash": ""
   },
   "src/sections/Experience.tsx": {

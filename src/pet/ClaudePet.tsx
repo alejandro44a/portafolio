@@ -51,7 +51,7 @@ const CLICK_LINES = [
 const SECTION_LINES: Record<string, string> = {
   top: 'Mueve el mouse sobre el cromo ✦',
   about: 'Este es Alejandro 👀',
-  experience: 'Amazon, Banorte, CTR… nada mal',
+  experience: 'CTR, Banorte, Amazon… nada mal',
   skills: 'Pasa el mouse por las tarjetas',
   contact: '¡Mándale un correo! ✉',
 };

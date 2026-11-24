@@ -37,7 +37,7 @@ export const projects: Project[] = [
     kind: 'IA · Integración',
     summary: 'Servidor MCP que conecta a Claude con un CRM corporativo.',
     description:
-      'Servidor MCP (Model Context Protocol) en Python que permite a Claude consultar y operar un CRM corporativo en lenguaje natural: clientes, oportunidades, cotizaciones, actividades y reportes. Las escrituras muestran primero una vista previa, piden confirmación y después verifican que el cambio se guardó. Desarrollado con apoyo de IA (Claude Code): diseño, reglas de datos, pruebas y operación a mi cargo. La ilustración no muestra datos reales.',
+      'Desarrollé un servidor MCP (Model Context Protocol) en Python que permite a Claude consultar y operar un CRM corporativo en lenguaje natural: clientes, oportunidades, cotizaciones, actividades y reportes. Las escrituras muestran primero una vista previa, piden confirmación y después verifican que el cambio se guardó. Lo construí con apoyo de IA (Claude Code); el diseño, las reglas de datos, las pruebas y la operación estuvieron a mi cargo. La ilustración no muestra datos reales.',
     tech: ['Python', 'MCP', 'FastMCP', 'API REST', 'OAuth2', 'Claude Code'],
     images: [],
     scene: 'mcp',
@@ -75,11 +75,11 @@ export const projects: Project[] = [
   },
 ];
 
-// Chronological: oldest first, current role last
+// Most recent first
 export const experience = [
-  { company: 'Amazon', role: 'Control de Inventarios', period: '2021 — 2022', points: ['Control y verificación de inventarios', 'Clasificación de paquetes', 'Coordinación para tiempos de entrega'] },
-  { company: 'Banorte', role: 'Operaciones Bancarias', period: '2024 — 2025', points: ['Sistemas para gestión de operaciones bancarias', 'Atención y orientación a clientes', 'Metas de servicio en equipo'] },
   { company: 'CTR Scientific', role: 'Administración de CRM (becario)', period: '2026 — 2027', points: ['Administración del CRM: altas, bajas y permisos de usuarios', 'Resolución de tickets y dudas de los usuarios', 'Reportes, documentación y capacitación', 'Automatización e integración de IA con el CRM'] },
+  { company: 'Banorte', role: 'Operaciones Bancarias', period: '2024 — 2025', points: ['Sistemas para gestión de operaciones bancarias', 'Atención y orientación a clientes', 'Metas de servicio en equipo'] },
+  { company: 'Amazon', role: 'Control de Inventarios', period: '2021 — 2022', points: ['Control y verificación de inventarios', 'Clasificación de paquetes', 'Coordinación para tiempos de entrega'] },
 ];
 
 export const skills = [
