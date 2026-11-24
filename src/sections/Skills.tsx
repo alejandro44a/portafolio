@@ -8,7 +8,7 @@ export default function Skills() {
       <div className="mb-10">
         <SectionTitle text="Capacidades" italic={6} count={skills.length} note="Español nativo · Inglés intermedio" />
       </div>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {skills.map((s, i) => (
           <SpotlightCard key={s.title} spotlightColor="rgba(217, 119, 87, 0.22)" className="hud h-full !rounded-none">
             <div className="flex h-full flex-col gap-6 p-2">

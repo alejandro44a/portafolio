@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import DecryptedText from '@/components/DecryptedText';
+import { links } from '@/data';
 import { useClock } from '@/hooks';
 
-const links = [
+const navLinks = [
   ['Proyectos', '#work'],
   ['Sobre mí', '#about'],
   ['Trayectoria', '#experience'],
@@ -32,7 +33,7 @@ export default function TopBar() {
       </div>
 
       <nav className="hidden items-center gap-6 md:flex" aria-label="Principal">
-        {links.map(([label, href]) => (
+        {navLinks.map(([label, href]) => (
           <a key={href} href={href} className="link-u">
             <DecryptedText text={label} animateOn="hover" speed={40} />
           </a>
@@ -41,7 +42,7 @@ export default function TopBar() {
 
       <div className="flex items-center gap-4">
         <span className="hidden text-bone/70 sm:inline">MTY {time} (CST)</span>
-        <a href="#contact" className="hud px-3 py-2 transition-colors hover:bg-bone hover:text-ink">
+        <a href={links.whatsapp} target="_blank" rel="noreferrer" aria-label="Contacto por WhatsApp" className="hud px-3 py-2 transition-colors hover:bg-bone hover:text-ink">
           Contacto
         </a>
       </div>

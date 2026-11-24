@@ -2,7 +2,7 @@
 source_file: "src/sections/TopBar.tsx"
 type: "code"
 community: "App Shell & Sections"
-location: "L11"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED

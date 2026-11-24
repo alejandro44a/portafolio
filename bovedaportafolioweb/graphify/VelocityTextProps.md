@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScrollVelocity.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 10"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_10
 ---
 
 # VelocityTextProps
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ScrollVelocity.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_10

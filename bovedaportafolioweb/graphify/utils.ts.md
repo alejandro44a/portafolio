@@ -1,12 +1,12 @@
 ---
 source_file: "src/lib/utils.ts"
 type: "code"
-community: "Dev Toolchain"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dev_Toolchain
+  - community/Community_7
 ---
 
 # utils.ts
@@ -16,4 +16,4 @@ tags:
 - [[cn()]] - `contains` [EXTRACTED]
 - [[tailwind-merge]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dev_Toolchain
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -2,7 +2,7 @@
 source_file: "src/data.ts"
 type: "code"
 community: "App Shell & Sections"
-location: "L65"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED

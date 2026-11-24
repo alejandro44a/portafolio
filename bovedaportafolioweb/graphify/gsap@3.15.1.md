@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "code"
-community: "Dev Toolchain"
+community: "Community 7"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dev_Toolchain
+  - community/Community_7
 ---
 
 # gsap@^3.15.1
@@ -15,4 +15,4 @@ tags:
 - [[dependencies]] - `contains` [EXTRACTED]
 - [[gsap]] - `declares` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dev_Toolchain
+#graphify/code #graphify/EXTRACTED #community/Community_7

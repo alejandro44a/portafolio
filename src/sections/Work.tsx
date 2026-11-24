@@ -22,7 +22,7 @@ export default function Work() {
       {/* warm glow under the drum, like the reference */}
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-2/3 bg-[radial-gradient(60%_55%_at_50%_70%,rgba(217,119,87,.16),transparent_70%)]" />
 
-      <SectionTitle text="Proyectos" italic={5} count={projects.length} note="Apps, juegos e IA — construidos de principio a fin." />
+      <SectionTitle text="Proyectos" italic={6} count={projects.length} note="Apps, juegos e IA — construidos de principio a fin." />
 
       <div className="relative mt-10 sm:mt-6">
         <ProjectCarousel projects={projects} onOpen={setOpen} />

@@ -13,7 +13,6 @@ tags:
 
 ## Connections
 - [[App.tsx]] - `imports_from` [EXTRACTED]
-- [[SectionTitle()]] - `imports` [EXTRACTED]
 - [[SectionTitle.tsx]] - `imports_from` [EXTRACTED]
 - [[Skills()]] - `contains` [EXTRACTED]
 - [[SpotlightCard.tsx]] - `imports_from` [EXTRACTED]

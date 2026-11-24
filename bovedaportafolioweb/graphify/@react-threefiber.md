@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Dev Toolchain"
+community: "Community 2"
 location: "L14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dev_Toolchain
+  - community/Community_2
 ---
 
 # @react-three/fiber
@@ -16,4 +16,4 @@ tags:
 - [[ClaudePet.tsx]] - `imports_from` [EXTRACTED]
 - [[package.json]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dev_Toolchain
+#graphify/concept #graphify/EXTRACTED #community/Community_2

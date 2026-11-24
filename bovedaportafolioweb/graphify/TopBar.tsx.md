@@ -13,11 +13,12 @@ tags:
 
 ## Connections
 - [[App.tsx]] - `imports_from` [EXTRACTED]
-- [[DecryptedText()]] - `imports` [EXTRACTED]
 - [[DecryptedText.tsx]] - `imports_from` [EXTRACTED]
 - [[TopBar()]] - `contains` [EXTRACTED]
+- [[data.ts]] - `imports_from` [EXTRACTED]
 - [[hooks.ts]] - `imports_from` [EXTRACTED]
-- [[links]] - `contains` [EXTRACTED]
+- [[links]] - `imports` [EXTRACTED]
+- [[navLinks]] - `contains` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
 - [[useClock()]] - `imports` [EXTRACTED]
 

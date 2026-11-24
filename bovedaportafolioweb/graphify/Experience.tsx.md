@@ -15,7 +15,6 @@ tags:
 - [[App.tsx]] - `imports_from` [EXTRACTED]
 - [[Experience()]] - `contains` [EXTRACTED]
 - [[Row()]] - `contains` [EXTRACTED]
-- [[SectionTitle()]] - `imports` [EXTRACTED]
 - [[SectionTitle.tsx]] - `imports_from` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[education]] - `imports` [EXTRACTED]

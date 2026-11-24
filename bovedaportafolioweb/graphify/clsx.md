@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Dev Toolchain"
+community: "Community 7"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dev_Toolchain
+  - community/Community_7
 ---
 
 # clsx
@@ -16,4 +16,4 @@ tags:
 - [[package.json]] - `imports` [EXTRACTED]
 - [[utils.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dev_Toolchain
+#graphify/concept #graphify/EXTRACTED #community/Community_7

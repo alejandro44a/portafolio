@@ -1,5 +1,5 @@
 import Magnet from '@/components/Magnet';
-import { profile } from '@/data';
+import { links, profile } from '@/data';
 import { useClock } from '@/hooks';
 
 export default function Footer() {
@@ -15,7 +15,7 @@ export default function Footer() {
           pronto!
         </h2>
         <Magnet padding={80} magnetStrength={3} wrapperClassName="mt-12">
-          <a href={`mailto:${profile.email}`} className="hud inline-block px-6 py-4 text-sm transition-colors hover:bg-bone hover:text-ink">
+          <a href={links.gmail} target="_blank" rel="noreferrer" className="hud inline-block px-6 py-4 text-sm transition-colors hover:bg-bone hover:text-ink">
             ✉ Escríbeme
           </a>
         </Magnet>
@@ -30,19 +30,19 @@ export default function Footer() {
         <p>
           <span className="text-bone/60">Escríbeme</span>
           <br />
-          <a href={`mailto:${profile.email}`} className="link-u normal-case">
+          <a href={links.gmail} target="_blank" rel="noreferrer" className="link-u normal-case">
             {'{ '}
             {profile.email}
             {' }'}
           </a>
         </p>
         <p>
-          <span className="text-bone/60">GitHub / Tel</span>
+          <span className="text-bone/60">GitHub / WhatsApp</span>
           <br />
           <a href={profile.github} target="_blank" rel="noreferrer" className="link-u">
             alejandro44a ↗
           </a>{' '}
-          · <a href={`tel:${profile.phone}`} className="link-u">{profile.phone}</a>
+          · <a href={links.whatsapp} target="_blank" rel="noreferrer" className="link-u">{profile.phone}</a>
         </p>
         <p className="text-bone/70">
           {profile.coords[0]} {profile.coords[1]}

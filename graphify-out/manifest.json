@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "src/data.ts": {
-    "mtime": 1795208926.5658991,
-    "seen": 1795210486.7106469,
-    "ast_hash": "3f051b6232d3319000e240e48bb00c04",
+    "mtime": 1795494408.3804574,
+    "seen": 1795494492.9719398,
+    "ast_hash": "6f301ce7442ca8494974b14bb45ed069",
     "semantic_hash": ""
   },
   "src/hooks.ts": {
@@ -96,27 +96,27 @@
     "semantic_hash": ""
   },
   "src/pet/ClaudePet.tsx": {
-    "mtime": 1795208926.5770552,
-    "seen": 1795210486.7106538,
-    "ast_hash": "9fb0b00dd3dae199c08847071485faf4",
+    "mtime": 1795494408.3824563,
+    "seen": 1795494492.9720564,
+    "ast_hash": "166e368491772d335039c9dc8ce7d8b7",
     "semantic_hash": ""
   },
   "src/sections/About.tsx": {
-    "mtime": 1795208926.581104,
-    "seen": 1795210486.7106552,
-    "ast_hash": "ba4d687e995355797be841b9ce703d1a",
+    "mtime": 1795494408.3804574,
+    "seen": 1795494492.9720652,
+    "ast_hash": "1fbf486dc5d1c74fbd8fdfe72be9ad93",
     "semantic_hash": ""
   },
   "src/sections/Experience.tsx": {
-    "mtime": 1795211778.502903,
-    "seen": 1795211819.503704,
-    "ast_hash": "a069f345b051dac87bcc176a8ecbc08b",
+    "mtime": 1795494449.4621327,
+    "seen": 1795494492.9720733,
+    "ast_hash": "97fc1db23c7fd7b366fae5141a2786cd",
     "semantic_hash": ""
   },
   "src/sections/Footer.tsx": {
-    "mtime": 1795208926.5828497,
-    "seen": 1795210486.7106583,
-    "ast_hash": "4772f4aa9f4a6c4e9cafe83c49c6c50a",
+    "mtime": 1795494408.3824563,
+    "seen": 1795494492.9720802,
+    "ast_hash": "691f90016d6beabe28a9a8673a18e208",
     "semantic_hash": ""
   },
   "src/sections/Hero.tsx": {
@@ -126,21 +126,21 @@
     "semantic_hash": ""
   },
   "src/sections/Skills.tsx": {
-    "mtime": 1795211778.9730878,
-    "seen": 1795211819.5037112,
-    "ast_hash": "f05d8a9546b398de97ab4db56c5243e7",
+    "mtime": 1795494408.3844543,
+    "seen": 1795494492.9720929,
+    "ast_hash": "8e2c476f4be5c89e237b02035c95b8ae",
     "semantic_hash": ""
   },
   "src/sections/TopBar.tsx": {
-    "mtime": 1795208926.5873213,
-    "seen": 1795210486.7106626,
-    "ast_hash": "9b92ff95b8a419530f83544926a0f3ae",
+    "mtime": 1795494408.3834536,
+    "seen": 1795494492.9720976,
+    "ast_hash": "dca747e3fd9345888ac79ed659a45ea6",
     "semantic_hash": ""
   },
   "src/sections/Work.tsx": {
-    "mtime": 1795211777.9916945,
-    "seen": 1795211819.5037153,
-    "ast_hash": "c30bf0c799c30b6f32c700bbd5393716",
+    "mtime": 1795494449.4156077,
+    "seen": 1795494492.9721005,
+    "ast_hash": "8aea38db9fd280adeb6d22a9dd1f6461",
     "semantic_hash": ""
   },
   "tsconfig.json": {

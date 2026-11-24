@@ -16,7 +16,6 @@ tags:
 - [[Hero()]] - `calls` [EXTRACTED]
 - [[Hero.tsx]] - `imports` [EXTRACTED]
 - [[TopBar()]] - `calls` [EXTRACTED]
-- [[TopBar.tsx]] - `imports` [EXTRACTED]
 - [[advance()]] - `calls` [EXTRACTED]
 - [[flipFrames()]] - `calls` [EXTRACTED]
 - [[isSpace()]] - `calls` [EXTRACTED]

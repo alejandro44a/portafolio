@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "code"
-community: "Dev Toolchain"
+community: "Community 2"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dev_Toolchain
+  - community/Community_2
 ---
 
 # @react-three/fiber@^9.8.2
@@ -15,4 +15,4 @@ tags:
 - [[@react-threefiber]] - `declares` [EXTRACTED]
 - [[dependencies]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dev_Toolchain
+#graphify/code #graphify/EXTRACTED #community/Community_2

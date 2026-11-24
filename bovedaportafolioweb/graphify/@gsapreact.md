@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Dev Toolchain"
+community: "Community 7"
 location: "L13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dev_Toolchain
+  - community/Community_7
 ---
 
 # @gsap/react
@@ -16,4 +16,4 @@ tags:
 - [[SplitText.tsx]] - `imports_from` [EXTRACTED]
 - [[package.json]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dev_Toolchain
+#graphify/concept #graphify/EXTRACTED #community/Community_7

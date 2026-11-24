@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[App.tsx]] - `imports_from` [EXTRACTED]
 - [[Footer()]] - `contains` [EXTRACTED]
-- [[Magnet()]] - `imports` [EXTRACTED]
 - [[Magnet.tsx]] - `imports_from` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[hooks.ts]] - `imports_from` [EXTRACTED]
+- [[links]] - `imports` [EXTRACTED]
 - [[profile]] - `imports` [EXTRACTED]
 - [[useClock()]] - `imports` [EXTRACTED]
 

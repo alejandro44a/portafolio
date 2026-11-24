@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Dev Toolchain"
+community: "Community 10"
 location: "L18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dev_Toolchain
+  - community/Community_10
 ---
 
 # motion
@@ -17,4 +17,4 @@ tags:
 - [[motion@12.43.0]] - `declares` [EXTRACTED]
 - [[package.json]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dev_Toolchain
+#graphify/concept #graphify/EXTRACTED #community/Community_10

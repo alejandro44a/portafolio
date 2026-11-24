@@ -11,10 +11,28 @@
       "color": "1"
     },
     {
+      "id": "n_src_sections_about_about",
+      "type": "file",
+      "file": "About().md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_sections_about",
+      "type": "file",
+      "file": "About.tsx.md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
       "id": "n_src_app_app",
       "type": "file",
       "file": "App().md",
-      "x": 20,
+      "x": 420,
       "y": 80,
       "width": 180,
       "height": 60
@@ -23,7 +41,7 @@
       "id": "n_src_app",
       "type": "file",
       "file": "App.tsx.md",
-      "x": 220,
+      "x": 620,
       "y": 80,
       "width": 180,
       "height": 60
@@ -32,7 +50,7 @@
       "id": "n_src_app_claudepet",
       "type": "file",
       "file": "ClaudePet.md",
-      "x": 420,
+      "x": 820,
       "y": 80,
       "width": 180,
       "height": 60
@@ -41,7 +59,7 @@
       "id": "n_src_sections_experience_experience",
       "type": "file",
       "file": "Experience().md",
-      "x": 620,
+      "x": 1020,
       "y": 80,
       "width": 180,
       "height": 60
@@ -50,7 +68,7 @@
       "id": "n_src_sections_experience",
       "type": "file",
       "file": "Experience.tsx.md",
-      "x": 820,
+      "x": 1220,
       "y": 80,
       "width": 180,
       "height": 60
@@ -59,8 +77,8 @@
       "id": "n_src_sections_footer_footer",
       "type": "file",
       "file": "Footer().md",
-      "x": 1020,
-      "y": 80,
+      "x": 20,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -68,8 +86,8 @@
       "id": "n_src_sections_footer",
       "type": "file",
       "file": "Footer.tsx.md",
-      "x": 1220,
-      "y": 80,
+      "x": 220,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -77,7 +95,7 @@
       "id": "n_src_sections_hero_hero",
       "type": "file",
       "file": "Hero().md",
-      "x": 20,
+      "x": 420,
       "y": 160,
       "width": 180,
       "height": 60
@@ -86,7 +104,7 @@
       "id": "n_src_sections_hero",
       "type": "file",
       "file": "Hero.tsx.md",
-      "x": 220,
+      "x": 620,
       "y": 160,
       "width": 180,
       "height": 60
@@ -95,7 +113,7 @@
       "id": "n_src_data_project",
       "type": "file",
       "file": "Project.md",
-      "x": 420,
+      "x": 820,
       "y": 160,
       "width": 180,
       "height": 60
@@ -104,7 +122,7 @@
       "id": "n_src_components_projectcarousel_projectcarousel",
       "type": "file",
       "file": "ProjectCarousel().md",
-      "x": 620,
+      "x": 1020,
       "y": 160,
       "width": 180,
       "height": 60
@@ -113,7 +131,7 @@
       "id": "n_src_components_projectcarousel",
       "type": "file",
       "file": "ProjectCarousel.tsx.md",
-      "x": 820,
+      "x": 1220,
       "y": 160,
       "width": 180,
       "height": 60
@@ -122,8 +140,8 @@
       "id": "n_src_components_projectcarousel_props",
       "type": "file",
       "file": "Props.md",
-      "x": 1020,
-      "y": 160,
+      "x": 20,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -131,8 +149,8 @@
       "id": "n_src_sections_experience_row",
       "type": "file",
       "file": "Row().md",
-      "x": 1220,
-      "y": 160,
+      "x": 220,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -140,7 +158,7 @@
       "id": "n_src_components_sectiontitle_sectiontitle",
       "type": "file",
       "file": "SectionTitle().md",
-      "x": 20,
+      "x": 420,
       "y": 240,
       "width": 180,
       "height": 60
@@ -149,7 +167,7 @@
       "id": "n_src_components_sectiontitle",
       "type": "file",
       "file": "SectionTitle.tsx.md",
-      "x": 220,
+      "x": 620,
       "y": 240,
       "width": 180,
       "height": 60
@@ -158,7 +176,7 @@
       "id": "n_src_sections_skills_skills",
       "type": "file",
       "file": "Skills().md",
-      "x": 420,
+      "x": 820,
       "y": 240,
       "width": 180,
       "height": 60
@@ -167,7 +185,7 @@
       "id": "n_src_sections_skills",
       "type": "file",
       "file": "Skills.tsx.md",
-      "x": 620,
+      "x": 1020,
       "y": 240,
       "width": 180,
       "height": 60
@@ -176,7 +194,7 @@
       "id": "n_src_sections_topbar_topbar",
       "type": "file",
       "file": "TopBar().md",
-      "x": 820,
+      "x": 1220,
       "y": 240,
       "width": 180,
       "height": 60
@@ -185,8 +203,8 @@
       "id": "n_src_sections_topbar",
       "type": "file",
       "file": "TopBar.tsx.md",
-      "x": 1020,
-      "y": 240,
+      "x": 20,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -194,8 +212,8 @@
       "id": "n_src_sections_work_work",
       "type": "file",
       "file": "Work().md",
-      "x": 1220,
-      "y": 240,
+      "x": 220,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -203,7 +221,7 @@
       "id": "n_src_sections_work",
       "type": "file",
       "file": "Work.tsx.md",
-      "x": 20,
+      "x": 420,
       "y": 320,
       "width": 180,
       "height": 60
@@ -212,7 +230,7 @@
       "id": "n_src_hooks_asset",
       "type": "file",
       "file": "asset().md",
-      "x": 220,
+      "x": 620,
       "y": 320,
       "width": 180,
       "height": 60
@@ -221,7 +239,7 @@
       "id": "n_src_data",
       "type": "file",
       "file": "data.ts.md",
-      "x": 420,
+      "x": 820,
       "y": 320,
       "width": 180,
       "height": 60
@@ -230,7 +248,7 @@
       "id": "n_src_data_education",
       "type": "file",
       "file": "education.md",
-      "x": 620,
+      "x": 1020,
       "y": 320,
       "width": 180,
       "height": 60
@@ -239,7 +257,7 @@
       "id": "n_src_data_experience",
       "type": "file",
       "file": "experience.md",
-      "x": 820,
+      "x": 1220,
       "y": 320,
       "width": 180,
       "height": 60
@@ -248,17 +266,17 @@
       "id": "n_src_hooks",
       "type": "file",
       "file": "hooks.ts.md",
-      "x": 1020,
-      "y": 320,
+      "x": 20,
+      "y": 400,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_sections_topbar_links",
+      "id": "n_src_data_links",
       "type": "file",
       "file": "links.md",
-      "x": 1220,
-      "y": 320,
+      "x": 220,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -266,7 +284,16 @@
       "id": "n_src_main",
       "type": "file",
       "file": "main.tsx.md",
-      "x": 20,
+      "x": 420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_sections_topbar_navlinks",
+      "type": "file",
+      "file": "navLinks.md",
+      "x": 620,
       "y": 400,
       "width": 180,
       "height": 60
@@ -275,7 +302,7 @@
       "id": "n_src_data_profile",
       "type": "file",
       "file": "profile.md",
-      "x": 220,
+      "x": 820,
       "y": 400,
       "width": 180,
       "height": 60
@@ -284,7 +311,7 @@
       "id": "n_src_data_projects",
       "type": "file",
       "file": "projects.md",
-      "x": 420,
+      "x": 1020,
       "y": 400,
       "width": 180,
       "height": 60
@@ -293,7 +320,7 @@
       "id": "n_ref_react",
       "type": "file",
       "file": "react.md",
-      "x": 620,
+      "x": 1220,
       "y": 400,
       "width": 180,
       "height": 60
@@ -302,8 +329,8 @@
       "id": "n_src_data_skills",
       "type": "file",
       "file": "skills.md",
-      "x": 820,
-      "y": 400,
+      "x": 20,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -311,8 +338,8 @@
       "id": "n_src_index",
       "type": "file",
       "file": "src_index.md",
-      "x": 1020,
-      "y": 400,
+      "x": 220,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -320,8 +347,8 @@
       "id": "n_src_data_stack",
       "type": "file",
       "file": "stack.md",
-      "x": 1220,
-      "y": 400,
+      "x": 420,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -329,7 +356,7 @@
       "id": "n_src_components_projectcarousel_usecardsize",
       "type": "file",
       "file": "useCardSize().md",
-      "x": 20,
+      "x": 620,
       "y": 480,
       "width": 180,
       "height": 60
@@ -338,7 +365,7 @@
       "id": "n_src_hooks_useclock",
       "type": "file",
       "file": "useClock().md",
-      "x": 220,
+      "x": 820,
       "y": 480,
       "width": 180,
       "height": 60
@@ -349,51 +376,15 @@
       "label": "Dev Toolchain",
       "x": 1620,
       "y": 0,
-      "width": 1760,
-      "height": 820,
+      "width": 1320,
+      "height": 720,
       "color": "2"
-    },
-    {
-      "id": "n_ref_gsap_react",
-      "type": "file",
-      "file": "@gsapreact.md",
-      "x": 1640,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_gsap_react",
-      "type": "file",
-      "file": "@gsapreact@2.1.2.md",
-      "x": 1840,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_react_three_fiber",
-      "type": "file",
-      "file": "@react-threefiber.md",
-      "x": 2040,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_react_three_fiber",
-      "type": "file",
-      "file": "@react-threefiber@9.8.2.md",
-      "x": 2240,
-      "y": 80,
-      "width": 180,
-      "height": 60
     },
     {
       "id": "n_ref_tailwindcss_vite",
       "type": "file",
       "file": "@tailwindcssvite.md",
-      "x": 2440,
+      "x": 1640,
       "y": 80,
       "width": 180,
       "height": 60
@@ -402,7 +393,7 @@
       "id": "n_package_devdependencies_tailwindcss_vite",
       "type": "file",
       "file": "@tailwindcssvite@4.3.5.md",
-      "x": 2640,
+      "x": 1840,
       "y": 80,
       "width": 180,
       "height": 60
@@ -411,7 +402,7 @@
       "id": "n_ref_types_node",
       "type": "file",
       "file": "@typesnode.md",
-      "x": 2840,
+      "x": 2040,
       "y": 80,
       "width": 180,
       "height": 60
@@ -420,7 +411,7 @@
       "id": "n_package_devdependencies_types_node",
       "type": "file",
       "file": "@typesnode@26.6.6.md",
-      "x": 3040,
+      "x": 2240,
       "y": 80,
       "width": 180,
       "height": 60
@@ -429,8 +420,8 @@
       "id": "n_ref_types_react",
       "type": "file",
       "file": "@typesreact.md",
-      "x": 1640,
-      "y": 160,
+      "x": 2440,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -438,8 +429,8 @@
       "id": "n_ref_types_react_dom",
       "type": "file",
       "file": "@typesreact-dom.md",
-      "x": 1840,
-      "y": 160,
+      "x": 2640,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -447,7 +438,7 @@
       "id": "n_package_devdependencies_types_react_dom",
       "type": "file",
       "file": "@typesreact-dom@19.3.0.md",
-      "x": 2040,
+      "x": 1640,
       "y": 160,
       "width": 180,
       "height": 60
@@ -456,7 +447,7 @@
       "id": "n_package_devdependencies_types_react",
       "type": "file",
       "file": "@typesreact@19.3.0.md",
-      "x": 2240,
+      "x": 1840,
       "y": 160,
       "width": 180,
       "height": 60
@@ -465,7 +456,7 @@
       "id": "n_ref_types_three",
       "type": "file",
       "file": "@typesthree.md",
-      "x": 2440,
+      "x": 2040,
       "y": 160,
       "width": 180,
       "height": 60
@@ -474,7 +465,7 @@
       "id": "n_package_devdependencies_types_three",
       "type": "file",
       "file": "@typesthree@0.187.0.md",
-      "x": 2640,
+      "x": 2240,
       "y": 160,
       "width": 180,
       "height": 60
@@ -483,7 +474,7 @@
       "id": "n_ref_vitejs_plugin_react",
       "type": "file",
       "file": "@vitejsplugin-react.md",
-      "x": 2840,
+      "x": 2440,
       "y": 160,
       "width": 180,
       "height": 60
@@ -492,7 +483,7 @@
       "id": "n_package_devdependencies_vitejs_plugin_react",
       "type": "file",
       "file": "@vitejsplugin-react@6.3.0.md",
-      "x": 3040,
+      "x": 2640,
       "y": 160,
       "width": 180,
       "height": 60
@@ -507,46 +498,10 @@
       "height": 60
     },
     {
-      "id": "n_ref_clsx",
-      "type": "file",
-      "file": "clsx.md",
-      "x": 1840,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_clsx",
-      "type": "file",
-      "file": "clsx@2.1.1.md",
-      "x": 2040,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_lib_utils_cn",
-      "type": "file",
-      "file": "cn().md",
-      "x": 2240,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies",
-      "type": "file",
-      "file": "dependencies.md",
-      "x": 2440,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
       "id": "n_package_scripts_deploy",
       "type": "file",
       "file": "deploy.md",
-      "x": 2640,
+      "x": 1840,
       "y": 240,
       "width": 180,
       "height": 60
@@ -555,7 +510,7 @@
       "id": "n_package_scripts_dev",
       "type": "file",
       "file": "dev.md",
-      "x": 2840,
+      "x": 2040,
       "y": 240,
       "width": 180,
       "height": 60
@@ -564,7 +519,7 @@
       "id": "n_package_devdependencies",
       "type": "file",
       "file": "devDependencies.md",
-      "x": 3040,
+      "x": 2240,
       "y": 240,
       "width": 180,
       "height": 60
@@ -573,8 +528,8 @@
       "id": "n_ref_gh_pages",
       "type": "file",
       "file": "gh-pages.md",
-      "x": 1640,
-      "y": 320,
+      "x": 2440,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -582,62 +537,8 @@
       "id": "n_package_devdependencies_gh_pages",
       "type": "file",
       "file": "gh-pages@6.3.0.md",
-      "x": 1840,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_gsap",
-      "type": "file",
-      "file": "gsap.md",
-      "x": 2040,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_gsap",
-      "type": "file",
-      "file": "gsap@3.15.1.md",
-      "x": 2240,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_lucide_react",
-      "type": "file",
-      "file": "lucide-react.md",
-      "x": 2440,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_lucide_react",
-      "type": "file",
-      "file": "lucide-react@1.77.0.md",
       "x": 2640,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_motion",
-      "type": "file",
-      "file": "motion_1.md",
-      "x": 2840,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_motion",
-      "type": "file",
-      "file": "motion@12.43.0.md",
-      "x": 3040,
-      "y": 320,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -646,7 +547,7 @@
       "type": "file",
       "file": "name.md",
       "x": 1640,
-      "y": 400,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -655,7 +556,7 @@
       "type": "file",
       "file": "package.json.md",
       "x": 1840,
-      "y": 400,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -664,7 +565,7 @@
       "type": "file",
       "file": "preview.md",
       "x": 2040,
-      "y": 400,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -673,34 +574,7 @@
       "type": "file",
       "file": "private.md",
       "x": 2240,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_react_dom",
-      "type": "file",
-      "file": "react-dom.md",
-      "x": 2440,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_react_dom",
-      "type": "file",
-      "file": "react-dom@19.3.1.md",
-      "x": 2640,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_react",
-      "type": "file",
-      "file": "react@19.3.1.md",
-      "x": 2840,
-      "y": 400,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -708,8 +582,8 @@
       "id": "n_ref_node_path",
       "type": "file",
       "file": "ref_node_path.md",
-      "x": 3040,
-      "y": 400,
+      "x": 2440,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -717,26 +591,8 @@
       "id": "n_package_scripts",
       "type": "file",
       "file": "scripts.md",
-      "x": 1640,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_tailwind_merge",
-      "type": "file",
-      "file": "tailwind-merge.md",
-      "x": 1840,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_tailwind_merge",
-      "type": "file",
-      "file": "tailwind-merge@3.7.1.md",
-      "x": 2040,
-      "y": 480,
+      "x": 2640,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -744,8 +600,8 @@
       "id": "n_ref_tailwindcss",
       "type": "file",
       "file": "tailwindcss.md",
-      "x": 2240,
-      "y": 480,
+      "x": 1640,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -753,26 +609,8 @@
       "id": "n_package_devdependencies_tailwindcss",
       "type": "file",
       "file": "tailwindcss@4.3.5.md",
-      "x": 2440,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_ref_three",
-      "type": "file",
-      "file": "three.md",
-      "x": 2640,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_package_dependencies_three",
-      "type": "file",
-      "file": "three@0.187.0.md",
-      "x": 2840,
-      "y": 480,
+      "x": 1840,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -780,8 +618,8 @@
       "id": "n_package_type",
       "type": "file",
       "file": "type.md",
-      "x": 3040,
-      "y": 480,
+      "x": 2040,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -789,8 +627,8 @@
       "id": "n_ref_typescript",
       "type": "file",
       "file": "typescript.md",
-      "x": 1640,
-      "y": 560,
+      "x": 2240,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -798,17 +636,8 @@
       "id": "n_package_devdependencies_typescript",
       "type": "file",
       "file": "typescript@7.0.2.md",
-      "x": 1840,
-      "y": 560,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_lib_utils",
-      "type": "file",
-      "file": "utils.ts.md",
-      "x": 2040,
-      "y": 560,
+      "x": 2440,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -816,8 +645,8 @@
       "id": "n_package_version",
       "type": "file",
       "file": "version.md",
-      "x": 2240,
-      "y": 560,
+      "x": 2640,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -825,8 +654,8 @@
       "id": "n_ref_vite",
       "type": "file",
       "file": "vite.md",
-      "x": 2440,
-      "y": 560,
+      "x": 1640,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -834,8 +663,8 @@
       "id": "n_vite_config",
       "type": "file",
       "file": "vite.config.ts.md",
-      "x": 2640,
-      "y": 560,
+      "x": 1840,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -843,8 +672,8 @@
       "id": "n_package_devdependencies_vite",
       "type": "file",
       "file": "vite@8.3.8.md",
-      "x": 2840,
-      "y": 560,
+      "x": 2040,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -852,17 +681,35 @@
       "id": "g2",
       "type": "group",
       "label": "Community 2",
-      "x": 3460,
+      "x": 3020,
       "y": 0,
       "width": 880,
-      "height": 420,
+      "height": 520,
       "color": "3"
+    },
+    {
+      "id": "n_ref_react_three_fiber",
+      "type": "file",
+      "file": "@react-threefiber.md",
+      "x": 3040,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react_three_fiber",
+      "type": "file",
+      "file": "@react-threefiber@9.8.2.md",
+      "x": 3240,
+      "y": 80,
+      "width": 180,
+      "height": 60
     },
     {
       "id": "n_src_pet_claudepet_click_lines",
       "type": "file",
       "file": "CLICK_LINES.md",
-      "x": 3480,
+      "x": 3440,
       "y": 80,
       "width": 180,
       "height": 60
@@ -871,7 +718,7 @@
       "id": "n_src_pet_claudepet_claudepet",
       "type": "file",
       "file": "ClaudePet().md",
-      "x": 3680,
+      "x": 3640,
       "y": 80,
       "width": 180,
       "height": 60
@@ -880,8 +727,8 @@
       "id": "n_src_pet_claudepet",
       "type": "file",
       "file": "ClaudePet.tsx.md",
-      "x": 3880,
-      "y": 80,
+      "x": 3040,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -889,8 +736,8 @@
       "id": "n_src_pet_claudepet_clawd",
       "type": "file",
       "file": "Clawd().md",
-      "x": 4080,
-      "y": 80,
+      "x": 3240,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -898,7 +745,7 @@
       "id": "n_src_pet_claudepet_mode",
       "type": "file",
       "file": "Mode.md",
-      "x": 3480,
+      "x": 3440,
       "y": 160,
       "width": 180,
       "height": 60
@@ -907,7 +754,7 @@
       "id": "n_src_pet_claudepet_petstate",
       "type": "file",
       "file": "PetState.md",
-      "x": 3680,
+      "x": 3640,
       "y": 160,
       "width": 180,
       "height": 60
@@ -916,8 +763,8 @@
       "id": "n_src_pet_claudepet_section_lines",
       "type": "file",
       "file": "SECTION_LINES.md",
-      "x": 3880,
-      "y": 160,
+      "x": 3040,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -925,8 +772,8 @@
       "id": "n_src_pet_claudepet_bodygeometry",
       "type": "file",
       "file": "bodyGeometry.md",
-      "x": 4080,
-      "y": 160,
+      "x": 3240,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -934,7 +781,7 @@
       "id": "n_src_pet_claudepet_now",
       "type": "file",
       "file": "now().md",
-      "x": 3480,
+      "x": 3440,
       "y": 240,
       "width": 180,
       "height": 60
@@ -943,7 +790,7 @@
       "id": "n_src_pet_claudepet_pick",
       "type": "file",
       "file": "pick().md",
-      "x": 3680,
+      "x": 3640,
       "y": 240,
       "width": 180,
       "height": 60
@@ -952,8 +799,26 @@
       "id": "n_src_pet_claudepet_readhidden",
       "type": "file",
       "file": "readHidden().md",
-      "x": 3880,
-      "y": 240,
+      "x": 3040,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_three",
+      "type": "file",
+      "file": "three.md",
+      "x": 3240,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_three",
+      "type": "file",
+      "file": "three@0.187.0.md",
+      "x": 3440,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -961,8 +826,8 @@
       "id": "n_src_pet_claudepet_writehidden",
       "type": "file",
       "file": "writeHidden().md",
-      "x": 4080,
-      "y": 240,
+      "x": 3640,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -970,7 +835,7 @@
       "id": "g3",
       "type": "group",
       "label": "shadcn & React Bits Config",
-      "x": 4420,
+      "x": 3980,
       "y": 0,
       "width": 1100,
       "height": 520,
@@ -980,7 +845,7 @@
       "id": "n_components_schema",
       "type": "file",
       "file": "$schema.md",
-      "x": 4440,
+      "x": 4000,
       "y": 80,
       "width": 180,
       "height": 60
@@ -989,7 +854,7 @@
       "id": "n_components_registries_react_bits",
       "type": "file",
       "file": "@react-bits.md",
-      "x": 4640,
+      "x": 4200,
       "y": 80,
       "width": 180,
       "height": 60
@@ -998,7 +863,7 @@
       "id": "n_components_aliases",
       "type": "file",
       "file": "aliases.md",
-      "x": 4840,
+      "x": 4400,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1007,7 +872,7 @@
       "id": "n_components_tailwind_basecolor",
       "type": "file",
       "file": "baseColor.md",
-      "x": 5040,
+      "x": 4600,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1016,7 +881,7 @@
       "id": "n_components_aliases_components",
       "type": "file",
       "file": "components.md",
-      "x": 5240,
+      "x": 4800,
       "y": 80,
       "width": 180,
       "height": 60
@@ -1025,7 +890,7 @@
       "id": "n_components",
       "type": "file",
       "file": "components.json.md",
-      "x": 4440,
+      "x": 4000,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1034,7 +899,7 @@
       "id": "n_components_tailwind_config",
       "type": "file",
       "file": "config.md",
-      "x": 4640,
+      "x": 4200,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1043,7 +908,7 @@
       "id": "n_components_tailwind_css",
       "type": "file",
       "file": "css.md",
-      "x": 4840,
+      "x": 4400,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1052,7 +917,7 @@
       "id": "n_components_tailwind_cssvariables",
       "type": "file",
       "file": "cssVariables.md",
-      "x": 5040,
+      "x": 4600,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1061,7 +926,7 @@
       "id": "n_components_aliases_hooks",
       "type": "file",
       "file": "hooks.md",
-      "x": 5240,
+      "x": 4800,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1070,7 +935,7 @@
       "id": "n_components_aliases_lib",
       "type": "file",
       "file": "lib.md",
-      "x": 4440,
+      "x": 4000,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1079,7 +944,7 @@
       "id": "n_components_registries",
       "type": "file",
       "file": "registries.md",
-      "x": 4640,
+      "x": 4200,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1088,7 +953,7 @@
       "id": "n_components_rsc",
       "type": "file",
       "file": "rsc.md",
-      "x": 4840,
+      "x": 4400,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1097,7 +962,7 @@
       "id": "n_components_style",
       "type": "file",
       "file": "style.md",
-      "x": 5040,
+      "x": 4600,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1106,7 +971,7 @@
       "id": "n_components_tailwind",
       "type": "file",
       "file": "tailwind.md",
-      "x": 5240,
+      "x": 4800,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1115,7 +980,7 @@
       "id": "n_components_tsx",
       "type": "file",
       "file": "tsx.md",
-      "x": 4440,
+      "x": 4000,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1124,7 +989,7 @@
       "id": "n_components_aliases_ui",
       "type": "file",
       "file": "ui.md",
-      "x": 4640,
+      "x": 4200,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1133,7 +998,7 @@
       "id": "n_components_aliases_utils",
       "type": "file",
       "file": "utils.md",
-      "x": 4840,
+      "x": 4400,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1143,7 +1008,7 @@
       "type": "group",
       "label": "Magnet Hover Physics",
       "x": 0,
-      "y": 900,
+      "y": 800,
       "width": 1100,
       "height": 520,
       "color": "5"
@@ -1153,7 +1018,7 @@
       "type": "file",
       "file": "DEFAULT_SPRING.md",
       "x": 20,
-      "y": 980,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1162,7 +1027,7 @@
       "type": "file",
       "file": "Entry.md",
       "x": 220,
-      "y": 980,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1171,7 +1036,7 @@
       "type": "file",
       "file": "Magnet().md",
       "x": 420,
-      "y": 980,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1180,7 +1045,7 @@
       "type": "file",
       "file": "Magnet.tsx.md",
       "x": 620,
-      "y": 980,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1189,7 +1054,7 @@
       "type": "file",
       "file": "MagnetAxis.md",
       "x": 820,
-      "y": 980,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1198,7 +1063,7 @@
       "type": "file",
       "file": "MagnetProps.md",
       "x": 20,
-      "y": 1060,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1207,7 +1072,7 @@
       "type": "file",
       "file": "MagnetSpring.md",
       "x": 220,
-      "y": 1060,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1216,7 +1081,7 @@
       "type": "file",
       "file": "Motion.md",
       "x": 420,
-      "y": 1060,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1225,7 +1090,7 @@
       "type": "file",
       "file": "Point.md",
       "x": 620,
-      "y": 1060,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1234,7 +1099,7 @@
       "type": "file",
       "file": "Settings_2.md",
       "x": 820,
-      "y": 1060,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1243,7 +1108,7 @@
       "type": "file",
       "file": "arbitrate().md",
       "x": 20,
-      "y": 1140,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1252,7 +1117,7 @@
       "type": "file",
       "file": "attach().md",
       "x": 220,
-      "y": 1140,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1261,7 +1126,7 @@
       "type": "file",
       "file": "field.md",
       "x": 420,
-      "y": 1140,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1270,7 +1135,7 @@
       "type": "file",
       "file": "reach().md",
       "x": 620,
-      "y": 1140,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1279,7 +1144,7 @@
       "type": "file",
       "file": "registry.md",
       "x": 820,
-      "y": 1140,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1288,7 +1153,7 @@
       "type": "file",
       "file": "smoothstep().md",
       "x": 20,
-      "y": 1220,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1297,7 +1162,7 @@
       "type": "file",
       "file": "wake().md",
       "x": 220,
-      "y": 1220,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1306,7 +1171,7 @@
       "type": "group",
       "label": "ClickSpark Effects",
       "x": 1620,
-      "y": 900,
+      "y": 800,
       "width": 880,
       "height": 520,
       "color": "6"
@@ -1316,7 +1181,7 @@
       "type": "file",
       "file": "Burst.md",
       "x": 1640,
-      "y": 980,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1325,7 +1190,7 @@
       "type": "file",
       "file": "ClickSpark.md",
       "x": 1840,
-      "y": 980,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1334,7 +1199,7 @@
       "type": "file",
       "file": "ClickSpark.tsx.md",
       "x": 2040,
-      "y": 980,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1343,7 +1208,7 @@
       "type": "file",
       "file": "ClickSparkEasing.md",
       "x": 2240,
-      "y": 980,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1352,7 +1217,7 @@
       "type": "file",
       "file": "ClickSparkHandle.md",
       "x": 1640,
-      "y": 1060,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1361,7 +1226,7 @@
       "type": "file",
       "file": "ClickSparkProps.md",
       "x": 1840,
-      "y": 1060,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1370,7 +1235,7 @@
       "type": "file",
       "file": "ClickSparkShape.md",
       "x": 2040,
-      "y": 1060,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1379,7 +1244,7 @@
       "type": "file",
       "file": "EASINGS.md",
       "x": 2240,
-      "y": 1060,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1388,7 +1253,7 @@
       "type": "file",
       "file": "SHAPES_1.md",
       "x": 1640,
-      "y": 1140,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1397,7 +1262,7 @@
       "type": "file",
       "file": "Settings_3.md",
       "x": 1840,
-      "y": 1140,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1406,7 +1271,7 @@
       "type": "file",
       "file": "Spark.md",
       "x": 2040,
-      "y": 1140,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1415,7 +1280,7 @@
       "type": "file",
       "file": "channels().md",
       "x": 2240,
-      "y": 1140,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1424,7 +1289,7 @@
       "type": "file",
       "file": "clamp()_3.md",
       "x": 1640,
-      "y": 1220,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1433,7 +1298,7 @@
       "type": "file",
       "file": "smoothstep()_1.md",
       "x": 1840,
-      "y": 1220,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1442,7 +1307,7 @@
       "type": "file",
       "file": "starPath().md",
       "x": 2040,
-      "y": 1220,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1451,7 +1316,7 @@
       "type": "file",
       "file": "toColors().md",
       "x": 2240,
-      "y": 1220,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1459,8 +1324,8 @@
       "id": "g6",
       "type": "group",
       "label": "DecryptedText Scramble",
-      "x": 3460,
-      "y": 900,
+      "x": 3020,
+      "y": 800,
       "width": 880,
       "height": 520,
       "color": "1"
@@ -1469,8 +1334,8 @@
       "id": "n_src_components_decryptedtext_decryptedtext",
       "type": "file",
       "file": "DecryptedText().md",
-      "x": 3480,
-      "y": 980,
+      "x": 3040,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1478,8 +1343,8 @@
       "id": "n_src_components_decryptedtext",
       "type": "file",
       "file": "DecryptedText.tsx.md",
-      "x": 3680,
-      "y": 980,
+      "x": 3240,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1487,8 +1352,8 @@
       "id": "n_src_components_decryptedtext_decryptedtextprops",
       "type": "file",
       "file": "DecryptedTextProps.md",
-      "x": 3880,
-      "y": 980,
+      "x": 3440,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1496,8 +1361,8 @@
       "id": "n_src_components_decryptedtext_engine",
       "type": "file",
       "file": "Engine.md",
-      "x": 4080,
-      "y": 980,
+      "x": 3640,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1505,8 +1370,8 @@
       "id": "n_src_components_decryptedtext_fontmetrics",
       "type": "file",
       "file": "FontMetrics.md",
-      "x": 3480,
-      "y": 1060,
+      "x": 3040,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1514,8 +1379,8 @@
       "id": "n_src_components_decryptedtext_frame",
       "type": "file",
       "file": "Frame.md",
-      "x": 3680,
-      "y": 1060,
+      "x": 3240,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1523,8 +1388,8 @@
       "id": "n_src_components_decryptedtext_group",
       "type": "file",
       "file": "Group.md",
-      "x": 3880,
-      "y": 1060,
+      "x": 3440,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1532,8 +1397,8 @@
       "id": "n_src_components_decryptedtext_point",
       "type": "file",
       "file": "Point_1.md",
-      "x": 4080,
-      "y": 1060,
+      "x": 3640,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1541,8 +1406,8 @@
       "id": "n_src_components_decryptedtext_run",
       "type": "file",
       "file": "Run.md",
-      "x": 3480,
-      "y": 1140,
+      "x": 3040,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1550,8 +1415,8 @@
       "id": "n_src_components_decryptedtext_runoptions",
       "type": "file",
       "file": "RunOptions.md",
-      "x": 3680,
-      "y": 1140,
+      "x": 3240,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1559,8 +1424,8 @@
       "id": "n_src_components_decryptedtext_advance",
       "type": "file",
       "file": "advance().md",
-      "x": 3880,
-      "y": 1140,
+      "x": 3440,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1568,8 +1433,8 @@
       "id": "n_src_components_decryptedtext_flipframes",
       "type": "file",
       "file": "flipFrames().md",
-      "x": 4080,
-      "y": 1140,
+      "x": 3640,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1577,8 +1442,8 @@
       "id": "n_src_components_decryptedtext_glyphwidths",
       "type": "file",
       "file": "glyphWidths.md",
-      "x": 3480,
-      "y": 1220,
+      "x": 3040,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1586,8 +1451,8 @@
       "id": "n_src_components_decryptedtext_isspace",
       "type": "file",
       "file": "isSpace().md",
-      "x": 3680,
-      "y": 1220,
+      "x": 3240,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1595,8 +1460,8 @@
       "id": "n_src_components_decryptedtext_prefersreducedmotion",
       "type": "file",
       "file": "prefersReducedMotion().md",
-      "x": 3880,
-      "y": 1220,
+      "x": 3440,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1604,8 +1469,8 @@
       "id": "n_src_components_decryptedtext_readfont",
       "type": "file",
       "file": "readFont().md",
-      "x": 4080,
-      "y": 1220,
+      "x": 3640,
+      "y": 1120,
       "width": 180,
       "height": 60
     },
@@ -1613,27 +1478,27 @@
       "id": "g7",
       "type": "group",
       "label": "Community 7",
-      "x": 4420,
-      "y": 900,
-      "width": 1100,
+      "x": 3980,
+      "y": 800,
+      "width": 1320,
       "height": 620,
       "color": "2"
     },
     {
-      "id": "n_src_sections_about_about",
+      "id": "n_ref_gsap_react",
       "type": "file",
-      "file": "About().md",
-      "x": 4440,
-      "y": 980,
+      "file": "@gsapreact.md",
+      "x": 4000,
+      "y": 880,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_sections_about",
+      "id": "n_package_dependencies_gsap_react",
       "type": "file",
-      "file": "About.tsx.md",
-      "x": 4640,
-      "y": 980,
+      "file": "@gsapreact@2.1.2.md",
+      "x": 4200,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1641,8 +1506,8 @@
       "id": "n_src_components_splittext_default_from",
       "type": "file",
       "file": "DEFAULT_FROM.md",
-      "x": 4840,
-      "y": 980,
+      "x": 4400,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1650,17 +1515,8 @@
       "id": "n_src_components_splittext_default_to",
       "type": "file",
       "file": "DEFAULT_TO.md",
-      "x": 5040,
-      "y": 980,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_scrollvelocity_fade_steps",
-      "type": "file",
-      "file": "FADE_STEPS.md",
-      "x": 5240,
-      "y": 980,
+      "x": 4600,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1668,8 +1524,8 @@
       "id": "n_src_components_splittext_kick",
       "type": "file",
       "file": "Kick.md",
-      "x": 4440,
-      "y": 1060,
+      "x": 4800,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1677,44 +1533,8 @@
       "id": "n_src_components_splittext_look",
       "type": "file",
       "file": "Look.md",
-      "x": 4640,
-      "y": 1060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_scrollvelocity_outline_style",
-      "type": "file",
-      "file": "OUTLINE_STYLE.md",
-      "x": 4840,
-      "y": 1060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_scrollvelocity_scrollvelocity",
-      "type": "file",
-      "file": "ScrollVelocity().md",
-      "x": 5040,
-      "y": 1060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_scrollvelocity",
-      "type": "file",
-      "file": "ScrollVelocity.tsx.md",
-      "x": 5240,
-      "y": 1060,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_scrollvelocity_scrollvelocityprops",
-      "type": "file",
-      "file": "ScrollVelocityProps.md",
-      "x": 4440,
-      "y": 1140,
+      "x": 5000,
+      "y": 880,
       "width": 180,
       "height": 60
     },
@@ -1722,8 +1542,8 @@
       "id": "n_src_components_splittext_splittext",
       "type": "file",
       "file": "SplitText().md",
-      "x": 4640,
-      "y": 1140,
+      "x": 4000,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1731,8 +1551,8 @@
       "id": "n_src_components_splittext",
       "type": "file",
       "file": "SplitText.tsx.md",
-      "x": 4840,
-      "y": 1140,
+      "x": 4200,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1740,8 +1560,8 @@
       "id": "n_src_components_splittext_splittexteffect",
       "type": "file",
       "file": "SplitTextEffect.md",
-      "x": 5040,
-      "y": 1140,
+      "x": 4400,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1749,8 +1569,8 @@
       "id": "n_src_components_splittext_splittextprops",
       "type": "file",
       "file": "SplitTextProps.md",
-      "x": 5240,
-      "y": 1140,
+      "x": 4600,
+      "y": 960,
       "width": 180,
       "height": 60
     },
@@ -1758,35 +1578,44 @@
       "id": "n_src_components_splittext_spring",
       "type": "file",
       "file": "Spring.md",
-      "x": 4440,
-      "y": 1220,
+      "x": 4800,
+      "y": 960,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_scrollvelocity_velocitymapping",
+      "id": "n_ref_clsx",
       "type": "file",
-      "file": "VelocityMapping.md",
-      "x": 4640,
-      "y": 1220,
+      "file": "clsx.md",
+      "x": 5000,
+      "y": 960,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_scrollvelocity_velocitytext",
+      "id": "n_package_dependencies_clsx",
       "type": "file",
-      "file": "VelocityText().md",
-      "x": 4840,
-      "y": 1220,
+      "file": "clsx@2.1.1.md",
+      "x": 4000,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_scrollvelocity_velocitytextprops",
+      "id": "n_src_lib_utils_cn",
       "type": "file",
-      "file": "VelocityTextProps.md",
-      "x": 5040,
-      "y": 1220,
+      "file": "cn().md",
+      "x": 4200,
+      "y": 1040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies",
+      "type": "file",
+      "file": "dependencies.md",
+      "x": 4400,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1794,8 +1623,8 @@
       "id": "n_src_components_splittext_fontsareloaded",
       "type": "file",
       "file": "fontsAreLoaded().md",
-      "x": 5240,
-      "y": 1220,
+      "x": 4600,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
@@ -1803,26 +1632,98 @@
       "id": "n_src_components_splittext_geteffect",
       "type": "file",
       "file": "getEffect().md",
-      "x": 4440,
-      "y": 1300,
+      "x": 4800,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_scrollvelocity_smootherstep",
+      "id": "n_ref_gsap",
       "type": "file",
-      "file": "smootherstep().md",
-      "x": 4640,
-      "y": 1300,
+      "file": "gsap.md",
+      "x": 5000,
+      "y": 1040,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_src_components_scrollvelocity_useelementwidth",
+      "id": "n_package_dependencies_gsap",
       "type": "file",
-      "file": "useElementWidth().md",
-      "x": 4840,
-      "y": 1300,
+      "file": "gsap@3.15.1.md",
+      "x": 4000,
+      "y": 1120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_lucide_react",
+      "type": "file",
+      "file": "lucide-react.md",
+      "x": 4200,
+      "y": 1120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_lucide_react",
+      "type": "file",
+      "file": "lucide-react@1.77.0.md",
+      "x": 4400,
+      "y": 1120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_react_dom",
+      "type": "file",
+      "file": "react-dom.md",
+      "x": 4600,
+      "y": 1120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react_dom",
+      "type": "file",
+      "file": "react-dom@19.3.1.md",
+      "x": 4800,
+      "y": 1120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react",
+      "type": "file",
+      "file": "react@19.3.1.md",
+      "x": 5000,
+      "y": 1120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_tailwind_merge",
+      "type": "file",
+      "file": "tailwind-merge.md",
+      "x": 4000,
+      "y": 1200,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_tailwind_merge",
+      "type": "file",
+      "file": "tailwind-merge@3.7.1.md",
+      "x": 4200,
+      "y": 1200,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_lib_utils",
+      "type": "file",
+      "file": "utils.ts.md",
+      "x": 4400,
+      "y": 1200,
       "width": 180,
       "height": 60
     },
@@ -1830,17 +1731,8 @@
       "id": "n_src_components_splittext_waveease",
       "type": "file",
       "file": "waveEase().md",
-      "x": 5040,
-      "y": 1300,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_src_components_scrollvelocity_wrap",
-      "type": "file",
-      "file": "wrap().md",
-      "x": 5240,
-      "y": 1300,
+      "x": 4600,
+      "y": 1200,
       "width": 180,
       "height": 60
     },
@@ -1849,7 +1741,7 @@
       "type": "group",
       "label": "TiltedCard 3D Tilt",
       "x": 0,
-      "y": 1600,
+      "y": 1500,
       "width": 880,
       "height": 520,
       "color": "3"
@@ -1859,7 +1751,7 @@
       "type": "file",
       "file": "Axis.md",
       "x": 20,
-      "y": 1680,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -1868,7 +1760,7 @@
       "type": "file",
       "file": "EDGE_STYLE.md",
       "x": 220,
-      "y": 1680,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -1877,7 +1769,7 @@
       "type": "file",
       "file": "GLARE_STYLE.md",
       "x": 420,
-      "y": 1680,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -1886,7 +1778,7 @@
       "type": "file",
       "file": "OrientationRequest.md",
       "x": 620,
-      "y": 1680,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -1895,7 +1787,7 @@
       "type": "file",
       "file": "Settings_4.md",
       "x": 20,
-      "y": 1760,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -1904,7 +1796,7 @@
       "type": "file",
       "file": "TiltedCard().md",
       "x": 220,
-      "y": 1760,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -1913,7 +1805,7 @@
       "type": "file",
       "file": "TiltedCard.tsx.md",
       "x": 420,
-      "y": 1760,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -1922,7 +1814,7 @@
       "type": "file",
       "file": "TiltedCardLayer().md",
       "x": 620,
-      "y": 1760,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -1931,7 +1823,7 @@
       "type": "file",
       "file": "TiltedCardLayerProps.md",
       "x": 20,
-      "y": 1840,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -1940,7 +1832,7 @@
       "type": "file",
       "file": "TiltedCardProps.md",
       "x": 220,
-      "y": 1840,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -1949,7 +1841,7 @@
       "type": "file",
       "file": "clamp()_4.md",
       "x": 420,
-      "y": 1840,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -1958,7 +1850,7 @@
       "type": "file",
       "file": "parseColor()_1.md",
       "x": 620,
-      "y": 1840,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -1967,7 +1859,7 @@
       "type": "file",
       "file": "smoother().md",
       "x": 20,
-      "y": 1920,
+      "y": 1820,
       "width": 180,
       "height": 60
     },
@@ -1976,7 +1868,7 @@
       "type": "file",
       "file": "step().md",
       "x": 220,
-      "y": 1920,
+      "y": 1820,
       "width": 180,
       "height": 60
     },
@@ -1985,7 +1877,7 @@
       "type": "file",
       "file": "toLength().md",
       "x": 420,
-      "y": 1920,
+      "y": 1820,
       "width": 180,
       "height": 60
     },
@@ -1994,7 +1886,7 @@
       "type": "group",
       "label": "TypeScript Config",
       "x": 1620,
-      "y": 1600,
+      "y": 1500,
       "width": 880,
       "height": 520,
       "color": "4"
@@ -2004,7 +1896,7 @@
       "type": "file",
       "file": "allowImportingTsExtensions.md",
       "x": 1640,
-      "y": 1680,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -2013,7 +1905,7 @@
       "type": "file",
       "file": "compilerOptions.md",
       "x": 1840,
-      "y": 1680,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -2022,7 +1914,7 @@
       "type": "file",
       "file": "include.md",
       "x": 2040,
-      "y": 1680,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -2031,7 +1923,7 @@
       "type": "file",
       "file": "isolatedModules.md",
       "x": 2240,
-      "y": 1680,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -2040,7 +1932,7 @@
       "type": "file",
       "file": "jsx.md",
       "x": 1640,
-      "y": 1760,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -2049,7 +1941,7 @@
       "type": "file",
       "file": "lib_1.md",
       "x": 1840,
-      "y": 1760,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -2058,7 +1950,7 @@
       "type": "file",
       "file": "module.md",
       "x": 2040,
-      "y": 1760,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -2067,7 +1959,7 @@
       "type": "file",
       "file": "moduleResolution.md",
       "x": 2240,
-      "y": 1760,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -2076,7 +1968,7 @@
       "type": "file",
       "file": "noEmit.md",
       "x": 1640,
-      "y": 1840,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -2085,7 +1977,7 @@
       "type": "file",
       "file": "paths.md",
       "x": 1840,
-      "y": 1840,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -2094,7 +1986,7 @@
       "type": "file",
       "file": "skipLibCheck.md",
       "x": 2040,
-      "y": 1840,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -2103,7 +1995,7 @@
       "type": "file",
       "file": "strict.md",
       "x": 2240,
-      "y": 1840,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -2112,7 +2004,7 @@
       "type": "file",
       "file": "target_1.md",
       "x": 1640,
-      "y": 1920,
+      "y": 1820,
       "width": 180,
       "height": 60
     },
@@ -2121,7 +2013,7 @@
       "type": "file",
       "file": "tsconfig.json.md",
       "x": 1840,
-      "y": 1920,
+      "y": 1820,
       "width": 180,
       "height": 60
     },
@@ -2130,7 +2022,134 @@
       "type": "file",
       "file": "types.md",
       "x": 2040,
-      "y": 1920,
+      "y": 1820,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g10",
+      "type": "group",
+      "label": "Community 10",
+      "x": 3020,
+      "y": 1500,
+      "width": 880,
+      "height": 520,
+      "color": "5"
+    },
+    {
+      "id": "n_src_components_scrollvelocity_fade_steps",
+      "type": "file",
+      "file": "FADE_STEPS.md",
+      "x": 3040,
+      "y": 1580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity_outline_style",
+      "type": "file",
+      "file": "OUTLINE_STYLE.md",
+      "x": 3240,
+      "y": 1580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity_scrollvelocity",
+      "type": "file",
+      "file": "ScrollVelocity().md",
+      "x": 3440,
+      "y": 1580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity",
+      "type": "file",
+      "file": "ScrollVelocity.tsx.md",
+      "x": 3640,
+      "y": 1580,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity_scrollvelocityprops",
+      "type": "file",
+      "file": "ScrollVelocityProps.md",
+      "x": 3040,
+      "y": 1660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity_velocitymapping",
+      "type": "file",
+      "file": "VelocityMapping.md",
+      "x": 3240,
+      "y": 1660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity_velocitytext",
+      "type": "file",
+      "file": "VelocityText().md",
+      "x": 3440,
+      "y": 1660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity_velocitytextprops",
+      "type": "file",
+      "file": "VelocityTextProps.md",
+      "x": 3640,
+      "y": 1660,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_motion",
+      "type": "file",
+      "file": "motion_1.md",
+      "x": 3040,
+      "y": 1740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_motion",
+      "type": "file",
+      "file": "motion@12.43.0.md",
+      "x": 3240,
+      "y": 1740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity_smootherstep",
+      "type": "file",
+      "file": "smootherstep().md",
+      "x": 3440,
+      "y": 1740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity_useelementwidth",
+      "type": "file",
+      "file": "useElementWidth().md",
+      "x": 3640,
+      "y": 1740,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_scrollvelocity_wrap",
+      "type": "file",
+      "file": "wrap().md",
+      "x": 3040,
+      "y": 1820,
       "width": 180,
       "height": 60
     },
@@ -2138,18 +2157,18 @@
       "id": "g11",
       "type": "group",
       "label": "LiquidChrome WebGL Shader",
-      "x": 3460,
-      "y": 1600,
+      "x": 3980,
+      "y": 1500,
       "width": 880,
       "height": 420,
-      "color": "5"
+      "color": "6"
     },
     {
       "id": "n_src_components_liquidchrome_liquidchrome",
       "type": "file",
       "file": "LiquidChrome().md",
-      "x": 3480,
-      "y": 1680,
+      "x": 4000,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -2157,8 +2176,8 @@
       "id": "n_src_components_liquidchrome",
       "type": "file",
       "file": "LiquidChrome.tsx.md",
-      "x": 3680,
-      "y": 1680,
+      "x": 4200,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -2166,8 +2185,8 @@
       "id": "n_src_components_liquidchrome_liquidchromeprops",
       "type": "file",
       "file": "LiquidChromeProps.md",
-      "x": 3880,
-      "y": 1680,
+      "x": 4400,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -2175,8 +2194,8 @@
       "id": "n_src_components_liquidchrome_program",
       "type": "file",
       "file": "Program.md",
-      "x": 4080,
-      "y": 1680,
+      "x": 4600,
+      "y": 1580,
       "width": 180,
       "height": 60
     },
@@ -2184,8 +2203,8 @@
       "id": "n_src_components_liquidchrome_settings",
       "type": "file",
       "file": "Settings.md",
-      "x": 3480,
-      "y": 1760,
+      "x": 4000,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -2193,8 +2212,8 @@
       "id": "n_src_components_liquidchrome_stroke",
       "type": "file",
       "file": "Stroke.md",
-      "x": 3680,
-      "y": 1760,
+      "x": 4200,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -2202,8 +2221,8 @@
       "id": "n_src_components_liquidchrome_target",
       "type": "file",
       "file": "Target.md",
-      "x": 3880,
-      "y": 1760,
+      "x": 4400,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -2211,8 +2230,8 @@
       "id": "n_src_components_liquidchrome_clamp",
       "type": "file",
       "file": "clamp().md",
-      "x": 4080,
-      "y": 1760,
+      "x": 4600,
+      "y": 1660,
       "width": 180,
       "height": 60
     },
@@ -2220,8 +2239,8 @@
       "id": "n_src_components_liquidchrome_compile",
       "type": "file",
       "file": "compile().md",
-      "x": 3480,
-      "y": 1840,
+      "x": 4000,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -2229,8 +2248,8 @@
       "id": "n_src_components_liquidchrome_link",
       "type": "file",
       "file": "link().md",
-      "x": 3680,
-      "y": 1840,
+      "x": 4200,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -2238,8 +2257,8 @@
       "id": "n_src_components_liquidchrome_parsecolor",
       "type": "file",
       "file": "parseColor().md",
-      "x": 3880,
-      "y": 1840,
+      "x": 4400,
+      "y": 1740,
       "width": 180,
       "height": 60
     },
@@ -2247,18 +2266,18 @@
       "id": "g12",
       "type": "group",
       "label": "Noise Grain Overlay",
-      "x": 4420,
-      "y": 1600,
+      "x": 0,
+      "y": 2100,
       "width": 880,
       "height": 420,
-      "color": "6"
+      "color": "1"
     },
     {
       "id": "n_src_components_noise_blends",
       "type": "file",
       "file": "BLENDS.md",
-      "x": 4440,
-      "y": 1680,
+      "x": 20,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2266,8 +2285,8 @@
       "id": "n_src_components_noise_noise",
       "type": "file",
       "file": "Noise().md",
-      "x": 4640,
-      "y": 1680,
+      "x": 220,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2275,8 +2294,8 @@
       "id": "n_src_components_noise",
       "type": "file",
       "file": "Noise.tsx.md",
-      "x": 4840,
-      "y": 1680,
+      "x": 420,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2284,8 +2303,8 @@
       "id": "n_src_components_noise_noiseblendmode",
       "type": "file",
       "file": "NoiseBlendMode.md",
-      "x": 5040,
-      "y": 1680,
+      "x": 620,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2293,8 +2312,8 @@
       "id": "n_src_components_noise_noiseprops",
       "type": "file",
       "file": "NoiseProps.md",
-      "x": 4440,
-      "y": 1760,
+      "x": 20,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2302,8 +2321,8 @@
       "id": "n_src_components_noise_clamp",
       "type": "file",
       "file": "clamp()_1.md",
-      "x": 4640,
-      "y": 1760,
+      "x": 220,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2311,8 +2330,8 @@
       "id": "n_src_components_noise_drawhair",
       "type": "file",
       "file": "drawHair().md",
-      "x": 4840,
-      "y": 1760,
+      "x": 420,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2320,8 +2339,8 @@
       "id": "n_src_components_noise_drawspeck",
       "type": "file",
       "file": "drawSpeck().md",
-      "x": 5040,
-      "y": 1760,
+      "x": 620,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2329,8 +2348,8 @@
       "id": "n_src_components_noise_generator",
       "type": "file",
       "file": "generator().md",
-      "x": 4440,
-      "y": 1840,
+      "x": 20,
+      "y": 2340,
       "width": 180,
       "height": 60
     },
@@ -2338,8 +2357,8 @@
       "id": "n_src_components_noise_painttile",
       "type": "file",
       "file": "paintTile().md",
-      "x": 4640,
-      "y": 1840,
+      "x": 220,
+      "y": 2340,
       "width": 180,
       "height": 60
     },
@@ -2347,18 +2366,18 @@
       "id": "g13",
       "type": "group",
       "label": "SpotlightCard Glow",
-      "x": 0,
-      "y": 2200,
+      "x": 1620,
+      "y": 2100,
       "width": 880,
       "height": 420,
-      "color": "1"
+      "color": "2"
     },
     {
       "id": "n_src_components_spotlightcard_palette",
       "type": "file",
       "file": "Palette.md",
-      "x": 20,
-      "y": 2280,
+      "x": 1640,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2366,8 +2385,8 @@
       "id": "n_src_components_spotlightcard_shapes",
       "type": "file",
       "file": "SHAPES.md",
-      "x": 220,
-      "y": 2280,
+      "x": 1840,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2375,8 +2394,8 @@
       "id": "n_src_components_spotlightcard_settings",
       "type": "file",
       "file": "Settings_1.md",
-      "x": 420,
-      "y": 2280,
+      "x": 2040,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2384,8 +2403,8 @@
       "id": "n_src_components_spotlightcard_spotlightcard",
       "type": "file",
       "file": "SpotlightCard().md",
-      "x": 620,
-      "y": 2280,
+      "x": 2240,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2393,8 +2412,8 @@
       "id": "n_src_components_spotlightcard",
       "type": "file",
       "file": "SpotlightCard.tsx.md",
-      "x": 20,
-      "y": 2360,
+      "x": 1640,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2402,8 +2421,8 @@
       "id": "n_src_components_spotlightcard_spotlightcardprops",
       "type": "file",
       "file": "SpotlightCardProps.md",
-      "x": 220,
-      "y": 2360,
+      "x": 1840,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2411,8 +2430,8 @@
       "id": "n_src_components_spotlightcard_spotlightshape",
       "type": "file",
       "file": "SpotlightShape.md",
-      "x": 420,
-      "y": 2360,
+      "x": 2040,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2420,8 +2439,8 @@
       "id": "n_src_components_spotlightcard_themes",
       "type": "file",
       "file": "THEMES.md",
-      "x": 620,
-      "y": 2360,
+      "x": 2240,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2429,8 +2448,8 @@
       "id": "n_src_components_spotlightcard_clamp",
       "type": "file",
       "file": "clamp()_2.md",
-      "x": 20,
-      "y": 2440,
+      "x": 1640,
+      "y": 2340,
       "width": 180,
       "height": 60
     },
@@ -2438,8 +2457,8 @@
       "id": "n_src_components_spotlightcard_falloff",
       "type": "file",
       "file": "falloff().md",
-      "x": 220,
-      "y": 2440,
+      "x": 1840,
+      "y": 2340,
       "width": 180,
       "height": 60
     },
@@ -2447,18 +2466,18 @@
       "id": "g14",
       "type": "group",
       "label": "Brand Identity & Fonts",
-      "x": 1620,
-      "y": 2200,
+      "x": 3020,
+      "y": 2100,
       "width": 660,
       "height": 420,
-      "color": "2"
+      "color": "3"
     },
     {
       "id": "n_index_alejandro_abrego",
       "type": "file",
       "file": "Alejandro Abrego.md",
-      "x": 1640,
-      "y": 2280,
+      "x": 3040,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2466,8 +2485,8 @@
       "id": "n_index_theme_palette",
       "type": "file",
       "file": "Dark theme palette with terracotta accent.md",
-      "x": 1840,
-      "y": 2280,
+      "x": 3240,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2475,8 +2494,8 @@
       "id": "n_index_google_fonts",
       "type": "file",
       "file": "Google Fonts.md",
-      "x": 2040,
-      "y": 2280,
+      "x": 3440,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2484,8 +2503,8 @@
       "id": "n_index_instrument_serif_font",
       "type": "file",
       "file": "Instrument Serif.md",
-      "x": 1640,
-      "y": 2360,
+      "x": 3040,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2493,8 +2512,8 @@
       "id": "n_index_jetbrains_mono_font",
       "type": "file",
       "file": "JetBrains Mono.md",
-      "x": 1840,
-      "y": 2360,
+      "x": 3240,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2502,8 +2521,8 @@
       "id": "n_index_portfolio_page",
       "type": "file",
       "file": "Portfolio landing page (index.html).md",
-      "x": 2040,
-      "y": 2360,
+      "x": 3440,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2511,8 +2530,8 @@
       "id": "n_index_uanl",
       "type": "file",
       "file": "UANL (Universidad Autonoma de Nuevo Leon).md",
-      "x": 1640,
-      "y": 2440,
+      "x": 3040,
+      "y": 2340,
       "width": 180,
       "height": 60
     },
@@ -2520,18 +2539,18 @@
       "id": "g16",
       "type": "group",
       "label": "Community 16",
-      "x": 3460,
-      "y": 2200,
+      "x": 3980,
+      "y": 2100,
       "width": 600,
       "height": 400,
-      "color": "3"
+      "color": "4"
     },
     {
       "id": "n_claude_b\u00f3veda_de_obsidian_bovedaportafolioweb",
       "type": "file",
       "file": "B\u00f3veda de Obsidian (`bovedaportafolioweb`).md",
-      "x": 3480,
-      "y": 2280,
+      "x": 4000,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2539,8 +2558,8 @@
       "id": "n_claude",
       "type": "file",
       "file": "CLAUDE.md",
-      "x": 3680,
-      "y": 2280,
+      "x": 4200,
+      "y": 2180,
       "width": 180,
       "height": 60
     },
@@ -2548,8 +2567,8 @@
       "id": "n_claude_memoria_en_grafos_graphify_obligatorio",
       "type": "file",
       "file": "Memoria en grafos (graphify) \u2014 obligatorio.md",
-      "x": 3480,
-      "y": 2360,
+      "x": 4000,
+      "y": 2260,
       "width": 180,
       "height": 60
     },
@@ -2557,8 +2576,8 @@
       "id": "n_claude_portafolio_web_alejandro_abrego",
       "type": "file",
       "file": "Portafolio web \u2014 Alejandro Abrego.md",
-      "x": 3680,
-      "y": 2360,
+      "x": 4200,
+      "y": 2260,
       "width": 180,
       "height": 60
     }
@@ -2586,6 +2605,24 @@
       "id": "e_src_data_src_data_project",
       "fromNode": "n_src_data",
       "toNode": "n_src_data_project",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_scrollvelocityprops",
+      "fromNode": "n_src_components_scrollvelocity",
+      "toNode": "n_src_components_scrollvelocity_scrollvelocityprops",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_velocitymapping",
+      "fromNode": "n_src_components_scrollvelocity",
+      "toNode": "n_src_components_scrollvelocity_velocitymapping",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_velocitytextprops",
+      "fromNode": "n_src_components_scrollvelocity",
+      "toNode": "n_src_components_scrollvelocity_velocitytextprops",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -2799,24 +2836,6 @@
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_scrollvelocityprops",
-      "fromNode": "n_src_components_scrollvelocity",
-      "toNode": "n_src_components_scrollvelocity_scrollvelocityprops",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_velocitymapping",
-      "fromNode": "n_src_components_scrollvelocity",
-      "toNode": "n_src_components_scrollvelocity_velocitymapping",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_velocitytextprops",
-      "fromNode": "n_src_components_scrollvelocity",
-      "toNode": "n_src_components_scrollvelocity_velocitytextprops",
-      "label": "contains [EXTRACTED]"
-    },
-    {
       "id": "e_src_components_splittext_src_components_splittext_kick",
       "fromNode": "n_src_components_splittext",
       "toNode": "n_src_components_splittext_kick",
@@ -2997,24 +3016,6 @@
       "label": "calls [EXTRACTED]"
     },
     {
-      "id": "e_src_sections_experience_src_components_sectiontitle_sectiontitle",
-      "fromNode": "n_src_sections_experience",
-      "toNode": "n_src_components_sectiontitle_sectiontitle",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_skills_src_components_sectiontitle_sectiontitle",
-      "fromNode": "n_src_sections_skills",
-      "toNode": "n_src_components_sectiontitle_sectiontitle",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_work_src_components_sectiontitle_sectiontitle",
-      "fromNode": "n_src_sections_work",
-      "toNode": "n_src_components_sectiontitle_sectiontitle",
-      "label": "imports [EXTRACTED]"
-    },
-    {
       "id": "e_src_components_sectiontitle_src_components_sectiontitle_sectiontitle",
       "fromNode": "n_src_components_sectiontitle",
       "toNode": "n_src_components_sectiontitle_sectiontitle",
@@ -3096,6 +3097,30 @@
       "id": "e_src_hooks_src_hooks_useclock",
       "fromNode": "n_src_hooks",
       "toNode": "n_src_hooks_useclock",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_about_about_src_components_splittext_splittext",
+      "fromNode": "n_src_sections_about_about",
+      "toNode": "n_src_components_splittext_splittext",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_about_about_src_components_scrollvelocity_scrollvelocity",
+      "fromNode": "n_src_sections_about_about",
+      "toNode": "n_src_components_scrollvelocity_scrollvelocity",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_sections_about_about",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_sections_about_about",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_sections_about_src_sections_about_about",
+      "fromNode": "n_src_sections_about",
+      "toNode": "n_src_sections_about_about",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -3225,9 +3250,51 @@
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_lib_utils_src_lib_utils_cn",
-      "fromNode": "n_src_lib_utils",
-      "toNode": "n_src_lib_utils_cn",
+      "id": "e_src_components_scrollvelocity_scrollvelocity_src_components_scrollvelocity_velocitytext",
+      "fromNode": "n_src_components_scrollvelocity_scrollvelocity",
+      "toNode": "n_src_components_scrollvelocity_velocitytext",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_scrollvelocity",
+      "fromNode": "n_src_components_scrollvelocity",
+      "toNode": "n_src_components_scrollvelocity_scrollvelocity",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_smootherstep",
+      "fromNode": "n_src_components_scrollvelocity",
+      "toNode": "n_src_components_scrollvelocity_smootherstep",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_velocitytext_src_components_scrollvelocity_useelementwidth",
+      "fromNode": "n_src_components_scrollvelocity_velocitytext",
+      "toNode": "n_src_components_scrollvelocity_useelementwidth",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_useelementwidth",
+      "fromNode": "n_src_components_scrollvelocity",
+      "toNode": "n_src_components_scrollvelocity_useelementwidth",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_velocitytext_src_components_scrollvelocity_wrap",
+      "fromNode": "n_src_components_scrollvelocity_velocitytext",
+      "toNode": "n_src_components_scrollvelocity_wrap",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_velocitytext",
+      "fromNode": "n_src_components_scrollvelocity",
+      "toNode": "n_src_components_scrollvelocity_velocitytext",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_wrap",
+      "fromNode": "n_src_components_scrollvelocity",
+      "toNode": "n_src_components_scrollvelocity_wrap",
       "label": "contains [EXTRACTED]"
     },
     {
@@ -3525,12 +3592,6 @@
       "label": "calls [EXTRACTED]"
     },
     {
-      "id": "e_src_sections_footer_src_components_magnet_magnet",
-      "fromNode": "n_src_sections_footer",
-      "toNode": "n_src_components_magnet_magnet",
-      "label": "imports [EXTRACTED]"
-    },
-    {
       "id": "e_src_components_magnet_src_components_magnet_magnet",
       "fromNode": "n_src_components_magnet",
       "toNode": "n_src_components_magnet_magnet",
@@ -3663,12 +3724,6 @@
       "label": "imports [EXTRACTED]"
     },
     {
-      "id": "e_src_sections_topbar_src_components_decryptedtext_decryptedtext",
-      "fromNode": "n_src_sections_topbar",
-      "toNode": "n_src_components_decryptedtext_decryptedtext",
-      "label": "imports [EXTRACTED]"
-    },
-    {
       "id": "e_src_components_decryptedtext_src_components_decryptedtext_decryptedtext",
       "fromNode": "n_src_components_decryptedtext",
       "toNode": "n_src_components_decryptedtext_decryptedtext",
@@ -3699,70 +3754,34 @@
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_src_components_scrollvelocity_scrollvelocity_src_components_scrollvelocity_velocitytext",
-      "fromNode": "n_src_components_scrollvelocity_scrollvelocity",
-      "toNode": "n_src_components_scrollvelocity_velocitytext",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_about_about_src_components_scrollvelocity_scrollvelocity",
-      "fromNode": "n_src_sections_about_about",
-      "toNode": "n_src_components_scrollvelocity_scrollvelocity",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_sections_about_src_components_scrollvelocity_scrollvelocity",
-      "fromNode": "n_src_sections_about",
-      "toNode": "n_src_components_scrollvelocity_scrollvelocity",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_scrollvelocity",
-      "fromNode": "n_src_components_scrollvelocity",
-      "toNode": "n_src_components_scrollvelocity_scrollvelocity",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_smootherstep",
-      "fromNode": "n_src_components_scrollvelocity",
-      "toNode": "n_src_components_scrollvelocity_smootherstep",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_scrollvelocity_velocitytext_src_components_scrollvelocity_useelementwidth",
-      "fromNode": "n_src_components_scrollvelocity_velocitytext",
-      "toNode": "n_src_components_scrollvelocity_useelementwidth",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_useelementwidth",
-      "fromNode": "n_src_components_scrollvelocity",
-      "toNode": "n_src_components_scrollvelocity_useelementwidth",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_scrollvelocity_velocitytext_src_components_scrollvelocity_wrap",
-      "fromNode": "n_src_components_scrollvelocity_velocitytext",
-      "toNode": "n_src_components_scrollvelocity_wrap",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_velocitytext",
-      "fromNode": "n_src_components_scrollvelocity",
-      "toNode": "n_src_components_scrollvelocity_velocitytext",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_src_components_scrollvelocity_src_components_scrollvelocity_wrap",
-      "fromNode": "n_src_components_scrollvelocity",
-      "toNode": "n_src_components_scrollvelocity_wrap",
-      "label": "contains [EXTRACTED]"
-    },
-    {
       "id": "e_src_components_splittext_src_components_splittext_fontsareloaded",
       "fromNode": "n_src_components_splittext",
       "toNode": "n_src_components_splittext_fontsareloaded",
       "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_splittext_splittext_src_components_splittext_fontsareloaded",
+      "fromNode": "n_src_components_splittext_splittext",
+      "toNode": "n_src_components_splittext_fontsareloaded",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_src_components_splittext_splittext_src_components_splittext_geteffect",
+      "fromNode": "n_src_components_splittext_splittext",
+      "toNode": "n_src_components_splittext_geteffect",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_splittext_src_components_splittext_geteffect",
+      "fromNode": "n_src_components_splittext",
+      "toNode": "n_src_components_splittext_geteffect",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_splittext_geteffect_src_components_splittext_waveease",
+      "fromNode": "n_src_components_splittext_geteffect",
+      "toNode": "n_src_components_splittext_waveease",
+      "label": "indirect_call [INFERRED]"
     }
   ]
 }

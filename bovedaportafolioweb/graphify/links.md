@@ -1,8 +1,8 @@
 ---
-source_file: "src/sections/TopBar.tsx"
+source_file: "src/data.ts"
 type: "code"
 community: "App Shell & Sections"
-location: "L5"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,8 @@ tags:
 # links
 
 ## Connections
-- [[TopBar.tsx]] - `contains` [EXTRACTED]
+- [[Footer.tsx]] - `imports` [EXTRACTED]
+- [[TopBar.tsx]] - `imports` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/App_Shell__Sections

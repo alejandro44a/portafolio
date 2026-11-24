@@ -13,7 +13,6 @@ tags:
 
 ## Connections
 - [[About()]] - `calls` [EXTRACTED]
-- [[About.tsx]] - `imports` [EXTRACTED]
 - [[Hero()]] - `calls` [EXTRACTED]
 - [[Hero.tsx]] - `imports` [EXTRACTED]
 - [[SplitText.tsx]] - `contains` [EXTRACTED]

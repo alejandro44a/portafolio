@@ -24,3 +24,4 @@ repo: https://github.com/alejandro44a/portafolio
 ## Bitácora
 
 - [[2026-11-20 Rediseño futurista + mascota Clawd]]
+- [[2026-11-23 Actualización de experiencia y contacto]]

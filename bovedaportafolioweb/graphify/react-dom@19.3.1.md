@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "code"
-community: "Dev Toolchain"
+community: "Community 7"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dev_Toolchain
+  - community/Community_7
 ---
 
 # react-dom@^19.3.1
@@ -15,4 +15,4 @@ tags:
 - [[dependencies]] - `contains` [EXTRACTED]
 - [[react-dom]] - `declares` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dev_Toolchain
+#graphify/code #graphify/EXTRACTED #community/Community_7

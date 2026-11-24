@@ -42,7 +42,7 @@ const SECTION_LINES: Record<string, string> = {
   top: 'Mueve el mouse sobre el cromo ✦',
   about: 'Este es Alejandro 👀',
   work: 'Haz click en un proyecto ↑',
-  experience: 'Banorte, Amazon… nada mal',
+  experience: 'Amazon, Banorte, CTR… nada mal',
   skills: 'Pasa el mouse por las tarjetas',
   contact: '¡Mándale un correo! ✉',
 };

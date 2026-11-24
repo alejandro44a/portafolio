@@ -6,3 +6,5 @@ node_modules/
 .obsidian/
 bovedaportafolioweb/
 package-lock.json
+AUDITORIA*.md
+demos-*/

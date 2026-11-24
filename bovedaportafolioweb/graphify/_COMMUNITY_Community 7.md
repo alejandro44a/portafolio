@@ -1,38 +1,41 @@
 ---
 type: community
-members: 25
+members: 28
 ---
 
 # Community 7
 
-**Members:** 25 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[About()]] - code - src/sections/About.tsx
-- [[About.tsx]] - code - src/sections/About.tsx
+- [[@gsapreact]] - concept - package.json
+- [[@gsapreact@2.1.2]] - code - package.json
 - [[DEFAULT_FROM]] - code - src/components/SplitText.tsx
 - [[DEFAULT_TO]] - code - src/components/SplitText.tsx
-- [[FADE_STEPS]] - code - src/components/ScrollVelocity.tsx
 - [[Kick]] - code - src/components/SplitText.tsx
 - [[Look]] - code - src/components/SplitText.tsx
-- [[OUTLINE_STYLE]] - code - src/components/ScrollVelocity.tsx
-- [[ScrollVelocity()]] - code - src/components/ScrollVelocity.tsx
-- [[ScrollVelocity.tsx]] - code - src/components/ScrollVelocity.tsx
-- [[ScrollVelocityProps]] - code - src/components/ScrollVelocity.tsx
 - [[SplitText()]] - code - src/components/SplitText.tsx
 - [[SplitText.tsx]] - code - src/components/SplitText.tsx
 - [[SplitTextEffect]] - code - src/components/SplitText.tsx
 - [[SplitTextProps]] - code - src/components/SplitText.tsx
 - [[Spring]] - code - src/components/SplitText.tsx
-- [[VelocityMapping]] - code - src/components/ScrollVelocity.tsx
-- [[VelocityText()]] - code - src/components/ScrollVelocity.tsx
-- [[VelocityTextProps]] - code - src/components/ScrollVelocity.tsx
+- [[clsx]] - concept - package.json
+- [[clsx@2.1.1]] - code - package.json
+- [[cn()]] - code - src/lib/utils.ts
+- [[dependencies]] - code - package.json
 - [[fontsAreLoaded()]] - code - src/components/SplitText.tsx
 - [[getEffect()]] - code - src/components/SplitText.tsx
-- [[smootherstep()]] - code - src/components/ScrollVelocity.tsx
-- [[useElementWidth()]] - code - src/components/ScrollVelocity.tsx
+- [[gsap]] - concept - package.json
+- [[gsap@3.15.1]] - code - package.json
+- [[lucide-react]] - concept - package.json
+- [[lucide-react@1.77.0]] - code - package.json
+- [[react-dom]] - concept - package.json
+- [[react-dom@19.3.1]] - code - package.json
+- [[react@19.3.1]] - code - package.json
+- [[tailwind-merge]] - concept - package.json
+- [[tailwind-merge@3.7.1]] - code - package.json
+- [[utils.ts]] - code - src/lib/utils.ts
 - [[waveEase()]] - code - src/components/SplitText.tsx
-- [[wrap()]] - code - src/components/ScrollVelocity.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,12 +45,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_App Shell & Sections]]
-- 3 edges to [[_COMMUNITY_Dev Toolchain]]
+- 8 edges to [[_COMMUNITY_App Shell & Sections]]
+- 7 edges to [[_COMMUNITY_Dev Toolchain]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[SplitText.tsx]] - degree 16, connects to 2 communities
-- [[ScrollVelocity.tsx]] - degree 13, connects to 2 communities
-- [[About.tsx]] - degree 10, connects to 1 community
-- [[SplitText()]] - degree 7, connects to 1 community
-- [[About()]] - degree 6, connects to 1 community
+- [[dependencies]] - degree 11, connects to 3 communities
+- [[react-dom]] - degree 3, connects to 2 communities
+- [[SplitText.tsx]] - degree 16, connects to 1 community
+- [[SplitText()]] - degree 6, connects to 1 community
+- [[clsx]] - degree 3, connects to 1 community

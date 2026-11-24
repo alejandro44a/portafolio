@@ -4,13 +4,20 @@ export const profile = {
   name: 'Alejandro Abrego',
   role: 'Ingeniero de Software',
   school: 'UANL — FIME',
-  semester: '6to semestre',
+  semester: '7mo semestre',
   location: 'García, Nuevo León, MX',
   timezone: 'America/Monterrey',
   coords: ['25°48′55″ N', '100°35′00″ W'],
   email: 'alejandrogo563@gmail.com',
-  phone: '8132538553',
+  phone: '8116046881',
   github: 'https://github.com/alejandro44a',
+};
+
+export const links = {
+  // Gmail web compose, addressed to me
+  gmail: `https://mail.google.com/mail/?view=cm&fs=1&to=${profile.email}`,
+  // 52 = Mexico country code
+  whatsapp: `https://wa.me/52${profile.phone}?text=${encodeURIComponent('Hola Alejandro, vi tu portafolio y me gustaría contactarte.')}`,
 };
 
 export type Project = {
@@ -56,15 +63,18 @@ export const projects: Project[] = [
   },
 ];
 
+// Chronological: oldest first, current role last
 export const experience = [
-  { company: 'Banorte', role: 'Operaciones Bancarias', period: '2024 — 2025', points: ['Sistemas para gestión de operaciones bancarias', 'Atención y orientación a clientes', 'Metas de servicio en equipo'] },
   { company: 'Amazon', role: 'Control de Inventarios', period: '2021 — 2022', points: ['Control y verificación de inventarios', 'Clasificación de paquetes', 'Coordinación para tiempos de entrega'] },
-  { company: 'MESA', role: 'Apoyo en Producción', period: '2019 — 2020', points: ['Inventarios y control de materiales', 'Organización del área de trabajo', 'Asistencia en producción'] },
+  { company: 'Banorte', role: 'Operaciones Bancarias', period: '2024 — 2025', points: ['Sistemas para gestión de operaciones bancarias', 'Atención y orientación a clientes', 'Metas de servicio en equipo'] },
+  { company: 'CTR Scientific', role: 'Administración de CRM (becario)', period: '2026 — 2027', points: ['Administración del CRM: altas, bajas y permisos de usuarios', 'Resolución de tickets y dudas de los usuarios', 'Reportes, documentación y capacitación', 'Automatización e integración de IA con el CRM'] },
 ];
 
 export const skills = [
   { title: 'Lenguajes', items: ['Java', 'Kotlin', 'Dart', 'TypeScript', 'JavaScript', 'Python', 'C', 'C++', 'C#'] },
   { title: 'Frameworks & Tools', items: ['React', 'Flutter', 'Firebase', 'KorGE', 'Git', 'OpenCV'] },
+  { title: 'IA & Automatización', items: ['Claude Code', 'Codex', 'Servidores MCP', 'Automatización con IA', 'Diseño de prompts', 'Skills y agentes'] },
+  { title: 'CRM & Soporte', items: ['SugarCRM', 'Gestión de usuarios', 'Tickets y soporte', 'Reportes', 'Capacitación'] },
   { title: 'Datos', items: ['SQL', 'Modelado de tablas', 'Power BI', 'Excel'] },
   { title: 'Humanas', items: ['Trabajo en equipo', 'Comunicación', 'Adaptabilidad', 'Resolución de problemas'] },
 ];

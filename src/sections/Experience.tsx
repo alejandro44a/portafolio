@@ -26,7 +26,7 @@ function Row({ left, title, sub, right, points }: { left: string; title: string;
 export default function Experience() {
   return (
     <section id="experience" className="px-4 py-24 sm:px-6">
-      <SectionTitle text="Trayectoria" italic={5} count={experience.length} note="Experiencia laboral — equipo, clientes y operaciones." />
+      <SectionTitle text="Trayectoria" italic={6} count={experience.length} note="Experiencia laboral — equipo, clientes y operaciones." />
       <ul className="mt-10 border-t border-line">
         {experience.map((e, i) => (
           <Row key={e.company} left={`./0${i + 1}`} title={e.company} sub={e.role} right={e.period} points={e.points} />

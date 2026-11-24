@@ -33,9 +33,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_App Shell & Sections]]
-- 1 edge to [[_COMMUNITY_Dev Toolchain]]
+- 6 edges to [[_COMMUNITY_App Shell & Sections]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
 - [[DecryptedText.tsx]] - degree 19, connects to 2 communities
-- [[DecryptedText()]] - degree 10, connects to 1 community
+- [[DecryptedText()]] - degree 9, connects to 1 community

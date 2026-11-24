@@ -13,7 +13,6 @@ tags:
 
 ## Connections
 - [[Footer()]] - `calls` [EXTRACTED]
-- [[Footer.tsx]] - `imports` [EXTRACTED]
 - [[Magnet.tsx]] - `contains` [EXTRACTED]
 - [[arbitrate()]] - `calls` [EXTRACTED]
 - [[attach()]] - `calls` [EXTRACTED]

@@ -21,14 +21,14 @@ export default function About() {
       </h2>
 
       <div className="mx-auto mt-20 grid max-w-6xl gap-10 md:grid-cols-3">
-        <p className="text-bone/70 md:col-start-1">— Estudiante de Ingeniería en Software en la UANL (FIME), sexto semestre.</p>
+        <p className="text-bone/70 md:col-start-1">— Estudiante de Ingeniería en Software en la UANL (FIME), séptimo semestre.</p>
         <SplitText
           tag="p"
           splitType="words"
           delay={18}
           className="leading-relaxed md:col-span-2"
           textAlign="left"
-          text="He construido apps móviles con Flutter y Firebase, juegos en Kotlin y un traductor de Lengua de Señas Mexicana con visión por computadora. Mi experiencia en Banorte y Amazon me enseñó a trabajar bajo presión, en equipo y con foco en el usuario — eso es lo que llevo a cada línea de código."
+          text="He construido apps móviles con Flutter y Firebase, juegos en Kotlin y un traductor de Lengua de Señas Mexicana con visión por computadora. Mi experiencia en CTR Scientific, Banorte y Amazon me enseñó a trabajar bajo presión, en equipo y con foco en el usuario — eso es lo que llevo a cada línea de código."
         />
       </div>
 
